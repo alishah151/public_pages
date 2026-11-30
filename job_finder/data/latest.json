@@ -1,18 +1,18 @@
 {
-  "date": "2026-11-28",
-  "generatedAt": "2026-11-28T08:33:07.157Z",
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T13:01:43.619Z",
   "meta": {
-    "fetchedCount": 1074,
-    "freshCount": 1049,
-    "alreadyProcessedCount": 25,
-    "eligibleCount": 182,
-    "droppedCount": 867,
-    "confirmedCount": 0,
+    "fetchedCount": 1054,
+    "freshCount": 1036,
+    "alreadyProcessedCount": 18,
+    "eligibleCount": 165,
+    "droppedCount": 871,
+    "confirmedCount": 1,
     "verifyCount": 0,
-    "matchedCount": 0,
-    "applyDocsCount": 0,
+    "matchedCount": 1,
+    "applyDocsCount": 1,
     "matcherNote": "local",
-    "refineNote": "No jobs to refine",
+    "refineNote": "Cursor refine failed; local matcher only",
     "filterNote": "Two-tier Pakistan remote filter + curated ATS + skip already-processed",
     "errors": [],
     "sources": [
@@ -26,5 +26,30 @@
       "muse"
     ]
   },
-  "jobs": []
+  "jobs": [
+    {
+      "id": "https://weworkremotely.com/remote-jobs/airbnb-senior-web-engineer-profile-community",
+      "source": "wwr",
+      "title": "Senior Web Engineer, Profile & Community",
+      "company": "Airbnb",
+      "url": "https://weworkremotely.com/remote-jobs/airbnb-senior-web-engineer-profile-community",
+      "location": "Anywhere in the World, 🇺🇸 United States of America",
+      "salary": "",
+      "tags": [
+        "Full-Stack Programming",
+        "Full-Time",
+        "weworkremotely"
+      ],
+      "description": "<p> <strong>Headquarters:</strong> Remote, USA </p> <div class=\"content-intro\"><p><span>Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possible for guests to connect with communities in a more authentic way.</span></p></div><p><span><strong>The Community You Will Join: </strong></span></p> <p>As a Web Engineer on the Profile &amp; Community team within Airbnb’s Passport &amp; Commerce organization, you’ll help build the social layer of Airbnb: a trusted social graph of real-world connections, the social features built on top of it, and the foundations that let people connect with the travelers they know and the people they meet along the way. The team is highly collaborative with its partners in design, product, data science, legal, and marketing to deliver features and experiences used by millions of people. We work closely with other engineering teams to ensure we build systems that are performant and configurable with architecture that's scalable and robust.</p> <p>&nbsp;</p> <p><span><strong>A Typical Day:&nbsp;</strong></span></p> <ul> <li>Collaborate with cross-functional partners such as Product Managers, Experience Designers and Engineers to design and deliver high-quality products on web</li> <li>Deliver high-impact social initiatives end to end.</li> <li>Build efficient and reusable web components and architect reliable, performant, and scalable solutions</li> <li>Identify areas of improvement and drive web best practices</li> <li>Working closely with Android and iOS engineers on the team to develop foundational, cross platform solutions</li> <li>Identify areas of improvement and drive web best practices, with a strong emphasis on performance, accessibility, and quality.</li> <li>Mentor, guide, advocate, and support the career growth of individual contributors.</li> </ul> <p><br><span><strong>Your Expertise:</strong></span></p> <ul> <li>5+ years of experience in web product engineering at scale..</li> <li>Expertise building and maintaining high-performance and scalable consumer web applications, preferably with TypeScript and React. Experience with design systems and componentized front-end architecture is a big plus.</li> <li>Extensive experience working with GraphQL and REST APIs, particularly in data-driven product experiences.</li> <li>Experience integrating third-party/vendor SDKs and building regulatory, verification, or compliance flows is a strong plus.</li> <li>You possess strong product sense and a passion for building intuitive web UI and UX for everyday, high-trust user flows.</li> <li>Demonstrated ability to collaborate with Product Management, Design, and other iOS, Android, and backend Engineers on complex product initiatives.</li> <li>Excellent engineering and coding skills. Solid understanding of client networking, performance, caching, client storage solutions, accessibility, and asynchronous programming.</li> <li>Love collaborating via code reviews and architecture discussions, and are motivated to improve their teammates' productivity.</li> <li>[Bonus] Experience with animation libraries.&nbsp;</li> </ul> <p><span><strong>Your Location:</strong></span></p> <p><span><span>This position is US - Remote Eligible. The role may include occasional work at an Airbnb office or attendance at offsites, as agreed to with your manager. While the position is Remote Eligible, you must live in a state where Airbnb, Inc. has a registered entity. </span><a href=\"https://careers.airbnb.com/\">Click here for the up-to-date list of excluded states. This list is continuously evolving, so please check back with us if the state you live in is on the exclusion list</a><span> . If your position is employed by another Airbnb entity, your recruiter will inform you what states you are elig",
+      "postedAt": "Sat, 28 Nov 2026 18:30:50 +0000",
+      "eligibilityTier": "confirmed",
+      "eligibilityReason": "Region list includes Asia/APAC/worldwide",
+      "matchScore": 82,
+      "matchReason": "Title is frontend-adjacent · Skills: react, typescript · Signals: spa, design system, performance, accessibility · Seniority: senior",
+      "matchedBy": "profile-matcher-v1",
+      "cvPdf": "assets/apply/wwr-airbnb-senior-web-engineer-profile-community-https-wewor-cv.pdf",
+      "coverLetterPdf": "assets/apply/wwr-airbnb-senior-web-engineer-profile-community-https-wewor-cover.pdf",
+      "applyDocSlug": "wwr-airbnb-senior-web-engineer-profile-community-https-wewor"
+    }
+  ]
 }
