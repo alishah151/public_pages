@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T13:01:43.624Z",
+  "updatedAt": "2026-12-01T16:48:36.408Z",
   "jobs": {
     "url:https://job-boards.greenhouse.io/canonical/jobs/5211861": {
       "firstSeen": "2026-11-17",
@@ -648,6 +648,60 @@
       "title": "Senior Web Engineer, Profile & Community",
       "company": "Airbnb",
       "url": "https://weworkremotely.com/remote-jobs/airbnb-senior-web-engineer-profile-community"
+    },
+    "url:https://weworkremotely.com/remote-jobs/airbnb-software-engineer-passport-commerce-web": {
+      "firstSeen": "2026-12-01",
+      "title": "Software Engineer, Passport & Commerce, Web",
+      "company": "Airbnb",
+      "url": "https://weworkremotely.com/remote-jobs/airbnb-software-engineer-passport-commerce-web"
+    },
+    "sid:wwr::https://weworkremotely.com/remote-jobs/airbnb-software-engineer-passport-commerce-web": {
+      "firstSeen": "2026-12-01",
+      "title": "Software Engineer, Passport & Commerce, Web",
+      "company": "Airbnb",
+      "url": "https://weworkremotely.com/remote-jobs/airbnb-software-engineer-passport-commerce-web"
+    },
+    "tc:software engineer, passport & commerce, web|airbnb": {
+      "firstSeen": "2026-12-01",
+      "title": "Software Engineer, Passport & Commerce, Web",
+      "company": "Airbnb",
+      "url": "https://weworkremotely.com/remote-jobs/airbnb-software-engineer-passport-commerce-web"
+    },
+    "url:https://weworkremotely.com/remote-jobs/airbnb-software-engineer-profile-community-web": {
+      "firstSeen": "2026-12-01",
+      "title": "Software Engineer, Profile & Community, Web",
+      "company": "Airbnb",
+      "url": "https://weworkremotely.com/remote-jobs/airbnb-software-engineer-profile-community-web"
+    },
+    "sid:wwr::https://weworkremotely.com/remote-jobs/airbnb-software-engineer-profile-community-web": {
+      "firstSeen": "2026-12-01",
+      "title": "Software Engineer, Profile & Community, Web",
+      "company": "Airbnb",
+      "url": "https://weworkremotely.com/remote-jobs/airbnb-software-engineer-profile-community-web"
+    },
+    "tc:software engineer, profile & community, web|airbnb": {
+      "firstSeen": "2026-12-01",
+      "title": "Software Engineer, Profile & Community, Web",
+      "company": "Airbnb",
+      "url": "https://weworkremotely.com/remote-jobs/airbnb-software-engineer-profile-community-web"
+    },
+    "url:https://www.arbeitnow.co.uk/jobs/companies/hargreaves-lansdown/software-engineering-manager-investment-growth-bristol-25865": {
+      "firstSeen": "2026-12-01",
+      "title": "Software Engineering Manager - Investment Growth",
+      "company": "Hargreaves Lansdown",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/hargreaves-lansdown/software-engineering-manager-investment-growth-bristol-25865"
+    },
+    "sid:arbeitnow::software-engineering-manager-investment-growth-bristol-25865": {
+      "firstSeen": "2026-12-01",
+      "title": "Software Engineering Manager - Investment Growth",
+      "company": "Hargreaves Lansdown",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/hargreaves-lansdown/software-engineering-manager-investment-growth-bristol-25865"
+    },
+    "tc:software engineering manager - investment growth|hargreaves lansdown": {
+      "firstSeen": "2026-12-01",
+      "title": "Software Engineering Manager - Investment Growth",
+      "company": "Hargreaves Lansdown",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/hargreaves-lansdown/software-engineering-manager-investment-growth-bristol-25865"
     }
   }
 }

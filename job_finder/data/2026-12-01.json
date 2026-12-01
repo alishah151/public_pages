@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T16:48:36.401Z",
+  "meta": {
+    "fetchedCount": 1099,
+    "freshCount": 1076,
+    "alreadyProcessedCount": 23,
+    "eligibleCount": 199,
+    "droppedCount": 877,
+    "confirmedCount": 2,
+    "verifyCount": 1,
+    "matchedCount": 3,
+    "applyDocsCount": 1,
+    "matcherNote": "local",
+    "refineNote": "Cursor refine failed; local matcher only",
+    "filterNote": "Two-tier Pakistan remote filter + curated ATS + skip already-processed",
+    "errors": [
+      {
+        "source": "ats:ashby:cursor",
+        "error": "https://api.ashbyhq.com/posting-api/job-board/cursor → HTTP 404"
+      }
+    ],
+    "sources": [
+      "remotive",
+      "remoteok",
+      "arbeitnow",
+      "himalayas",
+      "jobicy",
+      "ats",
+      "wwr",
+      "muse"
+    ]
+  },
+  "jobs": [
+    {
+      "id": "https://weworkremotely.com/remote-jobs/airbnb-software-engineer-passport-commerce-web",
+      "source": "wwr",
+      "title": "Software Engineer, Passport & Commerce, Web",
+      "company": "Airbnb",
+      "url": "https://weworkremotely.com/remote-jobs/airbnb-software-engineer-passport-commerce-web",
+      "location": "Anywhere in the World, 🇺🇸 United States of America",
+      "salary": "",
+      "tags": [
+        "Full-Stack Programming",
+        "Full-Time",
+        "weworkremotely"
+      ],
+      "description": "<p> <strong>Headquarters:</strong> Remote, USA </p> <div class=\"content-intro\"><p><span>Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possible for guests to connect with communities in a more authentic way.</span></p></div><p><strong>The Community You Will Join:</strong></p> <ul> <li>Passport &amp; Commerce builds the trusted account and commerce foundation that lets anyone, anywhere, become part of the Airbnb community — from their first sign-up, through the profile and connections they build, to every booking, benefit, and business transaction along the way.</li> <li>We're a newly formed org within Guest &amp; Host that brings together identity and commerce foundations under one roof. Our mission is to move Airbnb beyond the transaction — building a world where accounts create trust, value sticks, and the benefits our community earns travel with them, and their businesses, wherever they go.</li> <li>You'll work closely with Payments and Wallet engineering, Identity &amp; Privacy, Profile &amp; Community, and Guest &amp; Host product, design, and data science partners as we stand up this team's roadmap and technical foundations.</li> </ul> <p><strong>The Difference You Will Make:</strong></p> <ul> <li>As a Software Engineer on the Web team within Passport &amp; Commerce, you will build the web experiences that bring various account features to life for millions of guests and hosts. You'll own well-scoped features from technical design through launch, working closely with your backend, iOS, Android, and design counterparts.</li> <li>Success in this role looks like shipping reliable, performant, and polished web experiences that keep parity with our iOS and Android surfaces, growing your ownership over time as the web presence for this team expands, and becoming a dependable contributor the team can count on to deliver.</li> </ul> <p><strong>A Typical Day:</strong></p> <ul> <li>Design and build web features using modern, component-driven React and TypeScript</li> <li>Partner with product and design to turn new concepts into polished, accessible web experiences</li> <li>Collaborate with backend, iOS, and Android engineers to keep feature behavior and data consistent across platforms</li> <li>Write clean, well-tested, maintainable code, and actively participate in code and design reviews</li> <li>Learn from and collaborate with senior engineers on the team, and contribute to shared web patterns and best practices as the team scales</li> <li>Troubleshoot and resolve bugs, performance, and reliability issues affecting the web app</li> </ul> <p><strong>Your Expertise:</strong></p> <ul> <li>3+ years of professional front-end/web engineering experience, including shipping features in a large-scale, production consumer web application</li> <li>Proficiency in TypeScript and React (or a comparable modern framework), including component-driven architecture, state management, and data-fetching patterns (e.g., GraphQL)</li> <li>Experience working with backend and other platform (iOS and Android) engineers to integrate APIs and keep cross-platform experiences consistent</li> <li>A track record of delivering features from technical design through launch and iteration, with growing scope and independence</li> <li>Strong communication and collaboration skills, and a habit of seeking and acting on feedback</li> <li>Comfort operating with some ambiguity, including on a newly formed team establishing new surfaces for the first time</li> <li>Solid understanding of web performance, accessibility (WCAG), responsive design, and CI/deployment practices for a large-scale consumer site</li> </ul> <p>&nbsp;</p> <p><span><strong>Your Location:</strong></span></p> <p><span><span>This position is US - Remote Eligible. T",
+      "postedAt": "Tue, 01 Dec 2026 06:02:30 +0000",
+      "eligibilityTier": "confirmed",
+      "eligibilityReason": "Region list includes Asia/APAC/worldwide",
+      "matchScore": 82,
+      "matchReason": "Title is frontend-adjacent · Skills: react, typescript, responsive design · Signals: spa, performance, accessibility, remote · Seniority: senior",
+      "matchedBy": "profile-matcher-v1",
+      "cvPdf": "assets/apply/wwr-airbnb-software-engineer-passport-commerce-web-https-wew-cv.pdf",
+      "coverLetterPdf": "assets/apply/wwr-airbnb-software-engineer-passport-commerce-web-https-wew-cover.pdf",
+      "applyDocSlug": "wwr-airbnb-software-engineer-passport-commerce-web-https-wew"
+    },
+    {
+      "id": "https://weworkremotely.com/remote-jobs/airbnb-software-engineer-profile-community-web",
+      "source": "wwr",
+      "title": "Software Engineer, Profile & Community, Web",
+      "company": "Airbnb",
+      "url": "https://weworkremotely.com/remote-jobs/airbnb-software-engineer-profile-community-web",
+      "location": "Anywhere in the World, 🇺🇸 United States of America",
+      "salary": "",
+      "tags": [
+        "Full-Stack Programming",
+        "Full-Time",
+        "weworkremotely"
+      ],
+      "description": "<p> <strong>Headquarters:</strong> Remote, USA </p> <div class=\"content-intro\"><p><span>Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possible for guests to connect with communities in a more authentic way.</span></p></div><h4><strong>The Community You Will Join&nbsp;</strong></h4> <p>As a Web Engineer on the Profile &amp; Community team within Airbnb’s Passport &amp; Commerce organization, you’ll help build the social layer of Airbnb: a trusted social graph of real-world connections, the social features built on top of it, and the foundations that let people connect with the travelers they know and the people they meet along the way. The team is highly collaborative with its partners in design, product, data science, legal, and marketing to deliver features and experiences used by millions of people. We work closely with other engineering teams to ensure we build systems that are performant and configurable with architecture that's scalable and robust.</p> <p>&nbsp;</p> <p><strong>A typical day</strong></p> <ul> <li>Collaborate with cross-functional partners such as Product Managers, Experience Designers and Engineers to design and deliver high-quality products on web</li> <li>Deliver high-impact social initiatives end to end.</li> <li>Build efficient and reusable web components and architect reliable, performant, and scalable solutions</li> <li>Identify areas of improvement and drive web best practices</li> <li>Working closely with Android and iOS engineers on the team to develop foundational, cross platform solutions</li> </ul> <h3>&nbsp;</h3> <h3><strong>Your Expertise</strong></h3> <ul> <li>3+ years’ experience developing Web applications at scale with a high volume of users</li> <li>Strong expertise building and maintaining high-performance and scalable Web frontend experiences using Javascript/Typescript</li> <li>Experience with modern JavaScript/Typescript libraries and tooling (e.g. React, graphql)</li> <li>Fluency in HTML, CSS, and related web technologies</li> <li>Love collaborating via code reviews and architecture discussions, and are motivated to improve their teammates’ productivity</li> <li>You possess strong product sense and a passion for UX product development</li> <li>Demonstrated ability to collaborate with Product Management, Design, and other iOS, Android, and Web Engineers</li> <li>[Bonus] Experience with animation libraries.</li> </ul><div class=\"content-pay-transparency\"><div class=\"pay-input\"><div class=\"description\"><p><span><strong><span>How We'll Take Care of You:</span></strong></span></p> <p class=\"p1\"><span>Our job titles may span more than one career level. The actual base pay is dependent upon many factors, such as: training, transferable skills, work experience, business needs and market demands. The base pay range is subject to change and may be modified in the future. This role may also be eligible for bonus, equity, benefits, and Employee Travel Credits. &nbsp;</span></p></div><div class=\"title\">Pay Range</div><div class=\"pay-range\"><span>$162,000</span><span class=\"divider\">—</span><span>$186,000 USD</span></div></div></div><div class=\"content-conclusion\"><p>&nbsp;</p> <p><span><strong>Reasonable Accommodations:</strong> We are committed to providing reasonable accommodations throughout the recruitment process for applicants with disabilities. If you need assistance, or an accommodation, please let your recruiter know once you are contacted about a role.</span></p> <p><span><strong>A Note on Recruiting Scams:</strong> Scammers sometimes pose as Airbnb recruiters to get money or personal information from candidates. A few things that will always be true for Airbnb’s hiring process: our open roles are posted on Airbnb’s Career’s Page at careers.airbnb",
+      "postedAt": "Tue, 01 Dec 2026 06:02:37 +0000",
+      "eligibilityTier": "confirmed",
+      "eligibilityReason": "Region list includes Asia/APAC/worldwide",
+      "matchScore": 74,
+      "matchReason": "Title is frontend-adjacent · Skills: react, typescript, javascript, html, css · Signals: spa, performance, remote · Remote-friendly",
+      "matchedBy": "profile-matcher-v1"
+    },
+    {
+      "id": "software-engineering-manager-investment-growth-bristol-25865",
+      "source": "arbeitnow",
+      "title": "Software Engineering Manager - Investment Growth",
+      "company": "Hargreaves Lansdown",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/hargreaves-lansdown/software-engineering-manager-investment-growth-bristol-25865",
+      "location": "Bristol",
+      "salary": "",
+      "tags": [
+        "Digital"
+      ],
+      "description": "HELP US SHAPE THE FUTURE There’s never been a more exciting time to join HL. We’re looking for a Software Engineering Manager – Investment Growth to support our bold ambition to become the UK’s premier investment and savings platform, all in service of our purpose to help Britain build wealth with confidence. We’re transforming how we support our clients through personalised guidance, distinctive products and trusted expertise, and our people are at the heart of making that happen. Join us and you’ll have the opportunity to think boldly, do brilliant work and make a purposeful difference, while growing your career and helping to shape the next chapter of HL. ABOUT THE ROLE HL are looking for a talented Software Engineering Manager to lead one of our Investment Growth product engineering teams in building market-leading solutions for our clients. This is an opportunity to join the UK's number one investment services company, looking after over £180 billion in assets on behalf of more than 2 million UK investors. This is your chance to genuinely stamp your mark on one of the UK's most innovative and digital-focused businesses. You'll lead a cross-functional engineering team, combining technical leadership, people development and delivery excellence to create solutions that deliver better outcomes for our clients and colleagues. WHAT YOU’LL BE DOING Leading a cross-functional product engineering team. Supporting the growth of our Software Engineers. Driving technical delivery, continuous improvement and innovation. Partnering closely with technical/business leaders and teams to understand business processes and data flows/challenges/opportunities, and design solutions to deliver better outcomes for our clients and colleagues. Recruiting and shaping an existing team to be a high-performing set of talented and experienced professionals. Ownership of services under your team - maintenance, support, security and continuous improvement. Establish a culture that is driven by purpose and excellence, and a team that is motivated to make a difference. ABOUT YOU Essential Strong technology leadership experience within complex organisations. You set guard rails around scope, technology, quality, non-functional requirements, and best practices, then empower your team to find the best solution within these guard rails. You enjoy working in a product and client value driven environment. Collaborating closely with Product Managers and business stakeholders. Strong understanding of full-stack engineering best practices, including CICD and observability. Acted as a strong partner to multiple business areas to deliver on key priorities with a one-team mindset. Strong people focus – you prioritise your team’s learning and development, understand how to keep your team motivated and build a strong culture based on psychological safety. Able to manage ambiguity and seek clarity through collaboration and communication. Strong software engineering background, able to define and communicate complex architectural concepts to non-technical stakeholders. Proven experience in managing deliveries from discovery through to launch with high transparency and visibility throughout. Tech Stack TypeScript / React / Node.js / Terraform. AWS: Kubernetes / ECS / Docker / Lambda / SQS / DocumentDB. Limited PHP. We know great candidates don’t always meet every requirement. If this opportunity excites you and you have many of the skills and experiences we’re looking for, we encourage you to apply. WORKING PATTERN Location: Bristol – Welcome Building. Hours: 37.5 hours per week, with flexibility based on business demands. Hybrid / office expectations: Up to three days remote working, with two days a week in our Bristol office. INTERVIEW PROCESS This will be a three-stage interview process: Initial informal call with the hiring manager. First structured interview. Second structured interview. WHAT’S ON OFFER Discretionary annual bonus* and annual pay review 25 days* holida",
+      "postedAt": "2026-12-01T15:40:19.000Z",
+      "remote": false,
+      "eligibilityTier": "verify",
+      "eligibilityReason": "Confirm hires in Pakistan/Asia",
+      "matchScore": 74,
+      "matchReason": "Title is frontend-adjacent · Skills: react, typescript, node.js · Signals: node.js, spa, remote · Seniority: lead",
+      "matchedBy": "profile-matcher-v1"
+    }
+  ]
+}
