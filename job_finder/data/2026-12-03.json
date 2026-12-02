@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-02T22:12:24.923Z",
+  "meta": {
+    "fetchedCount": 1119,
+    "freshCount": 1097,
+    "alreadyProcessedCount": 22,
+    "eligibleCount": 208,
+    "droppedCount": 889,
+    "confirmedCount": 0,
+    "verifyCount": 3,
+    "matchedCount": 3,
+    "applyDocsCount": 1,
+    "matcherNote": "local",
+    "refineNote": "Cursor refine failed; local matcher only",
+    "filterNote": "Two-tier Pakistan remote filter + curated ATS + skip already-processed",
+    "errors": [
+      {
+        "source": "ats:ashby:cursor",
+        "error": "https://api.ashbyhq.com/posting-api/job-board/cursor → HTTP 404"
+      }
+    ],
+    "sources": [
+      "remotive",
+      "remoteok",
+      "arbeitnow",
+      "himalayas",
+      "jobicy",
+      "ats",
+      "wwr",
+      "muse"
+    ]
+  },
+  "jobs": [
+    {
+      "id": "remote-web-developer-345008",
+      "source": "arbeitnow",
+      "title": "Web Developer",
+      "company": "Companion Group Ltd",
+      "url": "https://www.arbeitnow.com/jobs/companies/companion-group-ltd/remote-web-developer-345008",
+      "location": "Remote job",
+      "salary": "",
+      "tags": [
+        "Engineering",
+        "Remote"
+      ],
+      "description": "Join our team of passionate individuals who strive to be one of the best game studios in the world. We are currently seeking experienced Web Dev Engineers who can contribute to our growth. As a fully remote studio with colleagues across the globe, we emphasise clear communication as much as our technical skills. Companion Group is an AAA co-development gaming studio with a globally distributed and fully remote setup. It is renowned for its ability to overcome the most intricate challenges in multiplayer game development and developing reliable multi-player games. We have become the primary choice for game dev studios aspiring to elevate their latest multiplayer titles, enabling scalability supporting large numbers of players, maximising player density, and crafting immersive gameplay experiences. Our portfolio boasts groundbreaking games developed in collaboration with major studios worldwide. We firmly believe that bringing together talented and passionate individuals and providing them with direction, autonomy, and trust creates a truly unique and inspiring work Environment. Create well-designed and tested code using best practices for web development, including for responsive design and mobile display Incorporate data from back-end databases and services Collaborate closely with other technical experts to ensure optimal network performance and seamless integration of multiplayer features. Work across the team to help provide a seamless web experience. Be at the forefront of our web presence and allow users a dynamic and immersive web experience. Provide accurate development estimates and comprehensive reporting to support efficient team collaboration across web, backend, and game teams Skills: Demonstrate a strong understanding of coding processes, standards, and methodologies Possess at least 5 years of professional web development experience, showcasing your expertise Showcase your abilities in React, NextJS, TypeScript, MUI and cloud service providers with your successful project history. Ability to work with CI/CD pipelines, PRs, and Web APIs Excel in teamwork within a collaborative development environment, contributing to the collective success. Embrace a positive and proactive approach, fostering a supportive and inspiring work atmosphere Exhibit a genuine passion for continuous learning and growth within a world-class web development team Experience in implementing web development workflows and operations using a variety of tools, including Azure DevOps. Experience in backend development, preferably with C# and ASP.Net Core. Build sites emphasising for reliability, extensibility, site performance, and cost-effectiveness. Profile and optimise code when necessary Rewards: Competative salary of £35,000 - £50,000 Per annum. Embark on a clearly defined career ladder, enabling you to progress in responsibilities and be rewarded accordingly. We like to grow from within. Enjoy the flexibility of a fully remote role, collaborating with top game developers from around the world. Join forces with industry leaders who will inspire and guide you on your path to success. Helping you grow and learn is a big part of our DNA Let’s build worlds that inspire and immerse players in the magic of a timeless era. Apply now and become part of one of the best game studios in the world! Find more English Speaking Jobs in Germany on Arbeitnow",
+      "postedAt": "2026-12-02T15:31:37.000Z",
+      "remote": true,
+      "eligibilityTier": "verify",
+      "eligibilityReason": "Confirm hires in Pakistan/Asia",
+      "matchScore": 80,
+      "matchReason": "Title is frontend-adjacent · Skills: react, typescript, responsive design · Signals: nextjs, performance, remote · Seniority: lead",
+      "matchedBy": "profile-matcher-v1",
+      "cvPdf": "assets/apply/arbeitnow-companion-group-ltd-web-developer-remote-web-devel-cv.pdf",
+      "coverLetterPdf": "assets/apply/arbeitnow-companion-group-ltd-web-developer-remote-web-devel-cover.pdf",
+      "applyDocSlug": "arbeitnow-companion-group-ltd-web-developer-remote-web-devel"
+    },
+    {
+      "id": "164578",
+      "source": "jobicy",
+      "title": "Senior Frontend Engineer",
+      "company": "LastPass",
+      "url": "https://jobicy.com/jobs/164578-senior-frontend-engineer-3",
+      "location": "Hungary",
+      "salary": "",
+      "tags": [
+        "Software Engineering",
+        "Senior",
+        "javascript"
+      ],
+      "description": "About LastPass LastPass delivers Secure Access Essentials, helping individuals and organizations manage and protect access to AI, applications, and credentials straight from the browser. Trusted by more than 100,000 businesses and millions of users worldwide, LastPass blends strong security with everyday simplicity. From discovering unapproved AI and applications to reducing login friction and securing credentials across the business, LastPass delivers on its mission to give everyone seamless access to everything they need to work, move fast, and stay protected as their environments evolve. Curious about our products? Visit our website and try it free! We welcome new ideas, support your growth, and recognize your value, if this aligns with what you are looking for in your next career move, Join Us! LastPass is looking for a Senior Frontend Engineer: In this role, you will evolve the LastPass browser extension. As a senior individual contributor, you will shape reliable in-browser experiences for millions of users — helping us deliver on our mission to give everyone seamless access to everything they need to work, move fast, and stay protected. About the team: You will join the Extension team within the Web Cluster at LastPass, a group of experienced and motivated engineers building the core web experiences for consumer users, including the browser extension. The team thrives on collaboration with cross-functional experts and product leaders to deliver impactful, user-centered solutions to customers every day. If you are passionate about complex problem solving and motivated by scale, then this is the role for you! Who will you work with? You will work alongside engineers with diverse skills and a broad focus, whose impact reaches across the engineering organization. You will frequently partner with Product Managers and Product Owners to align on product requirements, and with cross-functional experts and leaders. Your Engineering Manager will support your onboarding, day-to-day activities, and career development. What are some of the exciting challenges you will be working on? Shape the product by designing and shipping new features that solve customer and engineering needs Define the initiatives that drive the technological evolution of the application Evolve the browser extension across Chrome, Edge, Firefox, Safari, and Opera on the modern extension platform (Manifest V3, service workers, content scripts), keeping pace with changing browser capabilities Creating new features for the extension, including security-related capabilities Troubleshoot and debug internal and customer issues to resolve them quickly Influence and shape the engineering culture, creating an environment that is fulfilling to work in and successful in meeting customer needs Mentor and coach engineers in the team and organization to raise engineering capability What does it take to work at LastPass? Proven experience with JavaScript, TypeScript, and React, with solid HTML and CSS fundamental A track record of implementing unit and E2E tests, debugging, and integrating complex code Familiarity with OOP best practices, SOLID principles, Clean Code, and software design patterns Demonstrated ability to design, build, deliver, and maintain quality solutions on time, using version control, build, and bug tracking systems such as Git, GitLab CI, and Jira Experience with secure coding and building highly secure applications Hands-on experience with AI-assisted software development Recognised for excellent problem-solving skills and good written and verbal communication skills in English Known for attention to detail and strong organizational skills It's great, but not required : Experience with PHP Why LastPass? The leader in secure access High-growth, collaborative environment with inclusive teams Remote-first culture Competitive compensation Flexible Paid Time Off policies , including but not limited to: Quarterly Self-Care Days (4 extra paid days off annually",
+      "postedAt": "2026-11-27T16:26:20+00:00",
+      "eligibilityTier": "verify",
+      "eligibilityReason": "Confirm hires in Pakistan/Asia",
+      "matchScore": 78,
+      "matchReason": "Title match: senior frontend, frontend engineer · Skills: react, typescript, javascript, html, css · Signals: remote · Seniority: senior",
+      "matchedBy": "profile-matcher-v1"
+    },
+    {
+      "id": "software-engineer-front-end-berlin-382552",
+      "source": "arbeitnow",
+      "title": "Software Engineer, Front-End",
+      "company": "Superhuman",
+      "url": "https://www.arbeitnow.com/jobs/companies/superhuman/software-engineer-front-end-berlin-382552",
+      "location": "Hub - Berlin",
+      "salary": "",
+      "tags": [
+        "Engineering",
+        "Product",
+        "Design",
+        "and Marketing"
+      ],
+      "description": "Superhuman offers a dynamic hybrid working model for this role. This flexible approach gives team members the best of both worlds: plenty of focus time along with in-person collaboration that helps foster trust, innovation, and a strong team culture. About Superhuman Superhuman is an AI productivity suite that makes AI work for everyone. Over 40 million people rely on it daily to get work done. A recognized leader in productivity tools, Superhuman is the maker of popular products including Docs, Fathom, Go, GPTZero, Grammarly, and Mail. The newest product, Superhuman Go, builds on Grammarly’s ability to deliver help everywhere people work. It lets anyone build proactive agents that act as teammates across more than 1 million apps and websites, without changing how they work. Learn more at superhuman.com . The Opportunity To achieve our ambitious goals, we’re looking for Front-End Software Engineers to join our engineering teams. Front-End engineers build and own user-focused interfaces, work closely with Product and Design teams, and collaborate with other functional teams across the Engineering organization. Superhuman’s engineers and researchers have the freedom to innovate and uncover breakthroughs—and, in turn, influence our product roadmap. The complexity of our technical challenges is growing rapidly as we scale our interfaces, algorithms, and infrastructure. You can hear more from our team on our technical blog . As a Front-End Software Engineer at Superhuman, you will: Ship production-grade code to over 40 million daily active users. Grow and maintain the team’s technical excellence by focusing on best practices for the team and product. Contribute to the company's technical culture. Harness engagement metrics to identify and build new impactful features. Work on fun and technically challenging projects to deliver impactful apps on popular browsers. Use React and TypeScript while building super-refined and elegant user interfaces. Collaborate with internal teams such as Core, Growth, Enterprise, Trust, and Data to deliver delightful product offerings to our customers. Qualifications Brings at least 6 years of experience in Front-End development. Has expert-level software engineering fundamentals, including knowledge of algorithms and data structures. Has expert-level knowledge of JavaScript (and/or TypeScript), HTML, and CSS. Has extensive experience with ReactJS, AngularJS, or similar UI frameworks. Tackles infrastructure challenges when needed. Has extensive experience with modern web client development and testing tools. Has a deep understanding and extensive knowledge of continuous integration and delivery methods. Experienced mentor for junior engineers Track record of solving complex technical challenges, including the necessary stakeholder alignments. Has a demonstrated ability to work independently with minimal guidance, proactively manages tasks and priorities across multiple projects, analyzes and executes work efficiently, collaborates effectively with cross-functional teams, and thrives in fast-paced, results-driven environments. Compensation and Benefits Professional Growth: We believe that autonomy and trust are key to empowering our team members to do their best, most innovative work in a way that aligns with their interests, talents, and well-being A connected team: Superhuman builds a product that helps people connect, and we apply this mindset to our own team. Our remote-first, hybrid model enables a highly collaborative culture rooted in our values. We work to foster belonging among team members in a variety of ways. This includes our team member resource groups, Superhuman Circles, which promote connection among those with shared identities including BIPOC and LGBTQIA+ team members, women, and parents. We also celebrate our colleagues and accomplishments with global, local, and team-specific programs. Comprehensive benefits for candidates based in Germany: Superhuman offers all team members competit",
+      "postedAt": "2026-12-02T15:40:13.000Z",
+      "remote": false,
+      "eligibilityTier": "verify",
+      "eligibilityReason": "Confirm hires in Pakistan/Asia",
+      "matchScore": 60,
+      "matchReason": "Title is frontend-adjacent · Skills: react, reactjs, typescript, javascript, html, css · Signals: remote · Seniority: lead",
+      "matchedBy": "profile-matcher-v1"
+    }
+  ]
+}

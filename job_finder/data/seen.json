@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T16:48:36.408Z",
+  "updatedAt": "2026-12-02T22:12:24.934Z",
   "jobs": {
     "url:https://job-boards.greenhouse.io/canonical/jobs/5211861": {
       "firstSeen": "2026-11-17",
@@ -702,6 +702,60 @@
       "title": "Software Engineering Manager - Investment Growth",
       "company": "Hargreaves Lansdown",
       "url": "https://www.arbeitnow.co.uk/jobs/companies/hargreaves-lansdown/software-engineering-manager-investment-growth-bristol-25865"
+    },
+    "url:https://www.arbeitnow.com/jobs/companies/companion-group-ltd/remote-web-developer-345008": {
+      "firstSeen": "2026-12-03",
+      "title": "Web Developer",
+      "company": "Companion Group Ltd",
+      "url": "https://www.arbeitnow.com/jobs/companies/companion-group-ltd/remote-web-developer-345008"
+    },
+    "sid:arbeitnow::remote-web-developer-345008": {
+      "firstSeen": "2026-12-03",
+      "title": "Web Developer",
+      "company": "Companion Group Ltd",
+      "url": "https://www.arbeitnow.com/jobs/companies/companion-group-ltd/remote-web-developer-345008"
+    },
+    "tc:web developer|companion group ltd": {
+      "firstSeen": "2026-12-03",
+      "title": "Web Developer",
+      "company": "Companion Group Ltd",
+      "url": "https://www.arbeitnow.com/jobs/companies/companion-group-ltd/remote-web-developer-345008"
+    },
+    "url:https://jobicy.com/jobs/164578-senior-frontend-engineer-3": {
+      "firstSeen": "2026-12-03",
+      "title": "Senior Frontend Engineer",
+      "company": "LastPass",
+      "url": "https://jobicy.com/jobs/164578-senior-frontend-engineer-3"
+    },
+    "sid:jobicy::164578": {
+      "firstSeen": "2026-12-03",
+      "title": "Senior Frontend Engineer",
+      "company": "LastPass",
+      "url": "https://jobicy.com/jobs/164578-senior-frontend-engineer-3"
+    },
+    "tc:senior frontend engineer|lastpass": {
+      "firstSeen": "2026-12-03",
+      "title": "Senior Frontend Engineer",
+      "company": "LastPass",
+      "url": "https://jobicy.com/jobs/164578-senior-frontend-engineer-3"
+    },
+    "url:https://www.arbeitnow.com/jobs/companies/superhuman/software-engineer-front-end-berlin-382552": {
+      "firstSeen": "2026-12-03",
+      "title": "Software Engineer, Front-End",
+      "company": "Superhuman",
+      "url": "https://www.arbeitnow.com/jobs/companies/superhuman/software-engineer-front-end-berlin-382552"
+    },
+    "sid:arbeitnow::software-engineer-front-end-berlin-382552": {
+      "firstSeen": "2026-12-03",
+      "title": "Software Engineer, Front-End",
+      "company": "Superhuman",
+      "url": "https://www.arbeitnow.com/jobs/companies/superhuman/software-engineer-front-end-berlin-382552"
+    },
+    "tc:software engineer, front-end|superhuman": {
+      "firstSeen": "2026-12-03",
+      "title": "Software Engineer, Front-End",
+      "company": "Superhuman",
+      "url": "https://www.arbeitnow.com/jobs/companies/superhuman/software-engineer-front-end-berlin-382552"
     }
   }
 }
