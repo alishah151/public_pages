@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T22:12:24.934Z",
+  "updatedAt": "2026-12-04T01:34:44.708Z",
   "jobs": {
     "url:https://job-boards.greenhouse.io/canonical/jobs/5211861": {
       "firstSeen": "2026-11-17",
@@ -756,6 +756,60 @@
       "title": "Software Engineer, Front-End",
       "company": "Superhuman",
       "url": "https://www.arbeitnow.com/jobs/companies/superhuman/software-engineer-front-end-berlin-382552"
+    },
+    "url:https://weworkremotely.com/remote-jobs/mercury-senior-frontend-engineer-design-systems": {
+      "firstSeen": "2026-12-04",
+      "title": "Senior Frontend Engineer - Design Systems",
+      "company": "Mercury",
+      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-frontend-engineer-design-systems"
+    },
+    "sid:wwr::https://weworkremotely.com/remote-jobs/mercury-senior-frontend-engineer-design-systems": {
+      "firstSeen": "2026-12-04",
+      "title": "Senior Frontend Engineer - Design Systems",
+      "company": "Mercury",
+      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-frontend-engineer-design-systems"
+    },
+    "tc:senior frontend engineer - design systems|mercury": {
+      "firstSeen": "2026-12-04",
+      "title": "Senior Frontend Engineer - Design Systems",
+      "company": "Mercury",
+      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-frontend-engineer-design-systems"
+    },
+    "url:https://weworkremotely.com/remote-jobs/upstart-senior-frontend-software-engineer-personal-loans": {
+      "firstSeen": "2026-12-04",
+      "title": "Senior Frontend Software Engineer, Personal Loans",
+      "company": "Upstart",
+      "url": "https://weworkremotely.com/remote-jobs/upstart-senior-frontend-software-engineer-personal-loans"
+    },
+    "sid:wwr::https://weworkremotely.com/remote-jobs/upstart-senior-frontend-software-engineer-personal-loans": {
+      "firstSeen": "2026-12-04",
+      "title": "Senior Frontend Software Engineer, Personal Loans",
+      "company": "Upstart",
+      "url": "https://weworkremotely.com/remote-jobs/upstart-senior-frontend-software-engineer-personal-loans"
+    },
+    "tc:senior frontend software engineer, personal loans|upstart": {
+      "firstSeen": "2026-12-04",
+      "title": "Senior Frontend Software Engineer, Personal Loans",
+      "company": "Upstart",
+      "url": "https://weworkremotely.com/remote-jobs/upstart-senior-frontend-software-engineer-personal-loans"
+    },
+    "url:https://weworkremotely.com/remote-jobs/mercury-senior-full-stack-engineer": {
+      "firstSeen": "2026-12-04",
+      "title": "Senior Full-Stack Engineer",
+      "company": "Mercury",
+      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-full-stack-engineer"
+    },
+    "sid:wwr::https://weworkremotely.com/remote-jobs/mercury-senior-full-stack-engineer": {
+      "firstSeen": "2026-12-04",
+      "title": "Senior Full-Stack Engineer",
+      "company": "Mercury",
+      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-full-stack-engineer"
+    },
+    "tc:senior full-stack engineer|mercury": {
+      "firstSeen": "2026-12-04",
+      "title": "Senior Full-Stack Engineer",
+      "company": "Mercury",
+      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-full-stack-engineer"
     }
   }
 }

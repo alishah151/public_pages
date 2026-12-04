@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T01:34:44.696Z",
+  "meta": {
+    "fetchedCount": 1104,
+    "freshCount": 1083,
+    "alreadyProcessedCount": 21,
+    "eligibleCount": 204,
+    "droppedCount": 879,
+    "confirmedCount": 3,
+    "verifyCount": 0,
+    "matchedCount": 3,
+    "applyDocsCount": 2,
+    "matcherNote": "local",
+    "refineNote": "Cursor refine failed; local matcher only",
+    "filterNote": "Two-tier Pakistan remote filter + curated ATS + skip already-processed",
+    "errors": [
+      {
+        "source": "ats:ashby:cursor",
+        "error": "https://api.ashbyhq.com/posting-api/job-board/cursor → HTTP 404"
+      }
+    ],
+    "sources": [
+      "remotive",
+      "remoteok",
+      "arbeitnow",
+      "himalayas",
+      "jobicy",
+      "ats",
+      "wwr",
+      "muse"
+    ]
+  },
+  "jobs": [
+    {
+      "id": "https://weworkremotely.com/remote-jobs/mercury-senior-frontend-engineer-design-systems",
+      "source": "wwr",
+      "title": "Senior Frontend Engineer - Design Systems",
+      "company": "Mercury",
+      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-frontend-engineer-design-systems",
+      "location": "Anywhere in the World",
+      "salary": "",
+      "tags": [
+        "Full-Stack Programming",
+        "Full-Time",
+        "weworkremotely"
+      ],
+      "description": "<p> <strong>Headquarters:</strong> San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States </p> <p>\"We may say most aptly that the Analytical Engine weaves algebraic patterns just as the Jacquard loom weaves flowers and leaves.\"</p> <p>— Ada Lovelace, 1843</p> <p>What Lovelace saw in the loom was the pattern — flowers and leaves, repeated faithfully, each one begun by a hand that chose it. Mercury is built from patterns too. Every component, every interaction our customers come to trust, starts with someone deciding how it should go, and making it good enough to be used again and again. Tending those patterns, and giving everyone at Mercury the means to weave with them, is the work of our Design System team, and the north star of this role.</p> <p>As a Senior Frontend Engineer on the Design Systems team, you will build and care for those patterns: the components and foundations that everything else at Mercury is built on. Done well, a single decision here makes every product team faster.</p> <p>The ground under that work is shifting, though. Software is being built in new ways, and AI is increasingly part of how design systems are made and used. We are looking for someone who is fluent at that intersection: deeply versed in design systems, and equally as serious about what it takes to build a system that holds up at the leading edge of AI.</p> <p><strong>As part of this role, you will:</strong></p> <ul> <li>Build and maintain the components, patterns, and foundations (tokens, type, color, layout) that Mercury's product is woven from, holding a high bar for accessibility, performance, and pixel-level craft.</li> <li>Lead projects that ship new UI patterns to solve real pain points for product teams, helping them build better experiences faster.</li> <li>Develop a design system that's as ready for AI as it is for people, applying the technology to create leveraged outcomes.</li> <li>Invest in the design system's prototyping experience, shaping the next iteration of how our design function rapidly prototypes, iterates on the product, and explores new concepts.</li> <li>Raise the craft and AI fluency of the people around you, through mentorship and clear best practices.</li> </ul> <p><strong>The ideal candidate for the role:</strong></p> <p>We're looking for someone who cares about the foundational work that lets other people do their best work, and who's eager to help define what a design system means in a world where agents build alongside us. A successful candidate will likely have:</p> <ul> <li>7+ years of frontend development, with deep experience in React, TypeScript, and modern web technologies.</li> <li>Experience building or maintaining a design system or shared component library.</li> <li>A thorough command of modern frontend tooling: build systems, CI/CD, and testing.</li> <li>High agency, and comfort creating clarity in ambiguous spaces. You take ownership and move without waiting for a defined path.</li> <li>First-principles systems thinking that stays oriented to outcomes. You make clear decisions that drive toward results instead of getting stuck in open questions.</li> <li>Strong product taste, and an instinct for leverage: the change that makes many teams better, not the one component polished in isolation.</li> <li>Hands-on fluency at the intersection of AI and software development: a real command of how emerging AI paradigms are changing the way software gets built, and the ability to turn that into practical leverage, both for the design system itself and for the people who build on it.</li> </ul> <p>If this role interests you, we invite you to explore our public demo at <a href=\"https://demo.mercury.com/\">demo.mercury.com</a>.&nbsp;</p> <p><em>*Mercury is a fintech company, not an FDIC-insured bank. Banking services provided through Choice Financial Group and Column N.A., Members FDIC.</em></p> <p>Mercury values diversity &amp; belonging and is proud to be an Equal Employment Op",
+      "postedAt": "Thu, 03 Dec 2026 06:01:24 +0000",
+      "eligibilityTier": "confirmed",
+      "eligibilityReason": "Worldwide / Asia-friendly remote",
+      "matchScore": 98,
+      "matchReason": "Title match: senior frontend, frontend engineer · Skills: react, typescript · Signals: spa, design system, component library, performance · Seniority: senior",
+      "matchedBy": "profile-matcher-v1",
+      "cvPdf": "assets/apply/wwr-mercury-senior-frontend-engineer-design-systems-https-we-cv.pdf",
+      "coverLetterPdf": "assets/apply/wwr-mercury-senior-frontend-engineer-design-systems-https-we-cover.pdf",
+      "applyDocSlug": "wwr-mercury-senior-frontend-engineer-design-systems-https-we"
+    },
+    {
+      "id": "https://weworkremotely.com/remote-jobs/upstart-senior-frontend-software-engineer-personal-loans",
+      "source": "wwr",
+      "title": "Senior Frontend Software Engineer, Personal Loans",
+      "company": "Upstart",
+      "url": "https://weworkremotely.com/remote-jobs/upstart-senior-frontend-software-engineer-personal-loans",
+      "location": "Anywhere in the World",
+      "salary": "",
+      "tags": [
+        "Front-End Programming",
+        "Full-Time",
+        "weworkremotely"
+      ],
+      "description": "<p> <strong>Headquarters:</strong> United States | Remote </p> <div class=\"content-intro\"><p><strong>About Upstart</strong></p> <p>At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape access to credit, helping millions move forward financially with clarity and confidence.</p> <p>As the leading AI lending marketplace, we partner with banks and credit unions to expand access to affordable credit through technology that’s both radically intelligent and deeply human. Our platform runs over one million predictions per borrower using more than 3,000 signals, powering smarter, fairer decisions for millions of customers. But the numbers only hint at the impact. Every idea, every voice, and every contribution moves us closer to a world where credit never stands between people and their financial progress.</p> <p>We’re proudly digital-first, giving most Upstarters the flexibility to do their best work from wherever they thrive, alongside teammates across 80+ cities in the US and Canada. Digital-first doesn’t mean distant. We’re intentional about in-person connection through team onsites, planning sessions, and moments that spark creativity and trust. And whether you choose to work primarily from home or collaborate in-person from one of our offices in Columbus, Austin, the Bay Area, or New York City, you’ll have the support to work in the way that works best for you.</p> <p>If you’re energized by tackling meaningful problems, excited to innovate with purpose, and motivated by work that truly matters, we’d love to hear from you.</p></div><p><strong>The Team:&nbsp;</strong></p> <p class=\"wnfdntt _1ibi0s3f5 _1ibi0s3ce _1ibi0s3ea\">Unsecured Installments is one of Upstart's core lending products, helping borrowers access credit through a seamless, digitally native experience. The team owns critical parts of the borrower journey across offer generation, pricing, underwriting, funding, and borrower experience, while working closely with the broader lending platform that powers Upstart at scale. Recent work has focused on improving borrower flows, repricing and rate flexibility, partnership experiences, and the overall quality of the customer-facing experience.</p> <p class=\"wnfdntt _1ibi0s3f5 _1ibi0s3ce _1ibi0s3ea\">As a frontend software engineer on the Unsecured Installments team, you'll be a technical leader for the frontend experiences that borrowers interact with directly. Working primarily in React and TypeScript, you'll own the delivery of large, multi-month projects, shape the architecture of the team's mobile-web and full-stack surfaces, and set a high bar for quality across the borrower experience. You'll partner closely with product, design, and backend engineers to turn ambiguous problems into durable, well-architected solutions, and you'll mentor other engineers along the way.</p> <p>&nbsp;</p> <p><strong>How you’ll make an impact</strong></p> <ul class=\"wnfdnte\"> <li class=\"wnfdntd _1ibi0s33w\"> <p class=\"wnfdntt _1ibi0s3f5 _1ibi0s3ce _1ibi0s3ea\">Own the design and delivery of large, complex frontend initiatives using React and TypeScript, from planning and sequencing through launch and long-term maintenance.</p> </li> <li class=\"wnfdntd _1ibi0s33w\"> <p class=\"wnfdntt _1ibi0s3f5 _1ibi0s3ce _1ibi0s3ea\">Set technical direction for the team's frontend architecture, owning a 3–6 month roadmap and proactively addressing systemic gaps that threaten team effectiveness.</p> </li> <li class=\"wnfdntd _1ibi0s33w\"> <p class=\"wnfdntt _1ibi0s3f5 _1ibi0s3ce _1ibi0s3ea\">Partner closely with product, design, and backend engineers to translate roadmap priorities and borrower needs into scalable, high-quality experiences.</p> </li> <li class=\"wnfdntd _1ibi0s33w\"> <p class=\"wnfdntt _1ibi0s3f5 _1ibi0s3ce _1ibi0s3ea\">Raise the bar for engineering excellence through strong component and API design, thought",
+      "postedAt": "Thu, 03 Dec 2026 06:04:56 +0000",
+      "eligibilityTier": "confirmed",
+      "eligibilityReason": "Worldwide / Asia-friendly remote",
+      "matchScore": 90,
+      "matchReason": "Title match: senior frontend · Skills: react, typescript · Signals: spa, remote · Seniority: senior",
+      "matchedBy": "profile-matcher-v1",
+      "cvPdf": "assets/apply/wwr-upstart-senior-frontend-software-engineer-personal-loans-cv.pdf",
+      "coverLetterPdf": "assets/apply/wwr-upstart-senior-frontend-software-engineer-personal-loans-cover.pdf",
+      "applyDocSlug": "wwr-upstart-senior-frontend-software-engineer-personal-loans"
+    },
+    {
+      "id": "https://weworkremotely.com/remote-jobs/mercury-senior-full-stack-engineer",
+      "source": "wwr",
+      "title": "Senior Full-Stack Engineer",
+      "company": "Mercury",
+      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-full-stack-engineer",
+      "location": "Anywhere in the World",
+      "salary": "",
+      "tags": [
+        "Full-Stack Programming",
+        "Full-Time",
+        "weworkremotely"
+      ],
+      "description": "<p> <strong>Headquarters:</strong> San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States </p> <p>Since the dawn of aviation, pilots have faced the constant challenge of air resistance, much like sailors navigating the friction of water. Amidst this relentless struggle, the <em>trim tab</em> emerges as an ingenious yet understated marvel. Just as the wheel revolutionized transportation by easing movement over land, the <em>trim tab</em> simplifies flight, allowing for smoother navigation through the skies. It embodies the elegance of simplicity in engineering, transforming the demanding task of controlling an aircraft into a more graceful and manageable endeavor.&nbsp;</p> <p>At Mercury, we are committed to crafting an exceptional banking* experience for startups. Our team is passionately focused on ensuring our product not only meets but anticipates the needs of our customers.</p> <p>Our product engineering group is growing and we’re looking to hire <strong>senior full-stack engineers</strong>. We’re a team of pragmatic, product-minded engineers motivated by the desire to create lovable products that rescue our customers from frustrating, expensive legacy industry tools.&nbsp;</p> <p><strong>As part of this role, you will:</strong></p> <ul> <li>Feel a strong sense of product ownership and actively seek responsibility – we often self-organize on small/medium projects, and we want someone excited to help shape and build Mercury’s future.</li> <li>Work in an autonomous environment on a close-knit team, with a “startup within a startup” feel.</li> <li>Partner closely with designers and product leaders to ship lovable experiences. We want to transcend the status quo for banking and fintech software, and many of our customers are startups and appreciate our slick, magical designs.</li> <li>Join a team of experienced product engineers within one of our Mercury product groups such as Banking, Experiences, Expansion, or Risk.&nbsp;</li> </ul> <p><strong>The ideal candidate for the role:</strong></p> <ul> <li>Has 3-7 years of <strong>full-stack</strong> development experience, with knowledge of or excitement to learn Haskell, React, TypeScript, and Redux.</li> <li>Empathizes with users and can channel their perspective to build lovable products.</li> <li>Can balance tradeoffs and find creative solutions to accomplish goals.</li> <li>Actively incorporates AI tools into their workflow and is excited about leveraging them to amplify their impact — whether that's accelerating development, improving code quality, or finding creative solutions to hard problems.</li> <li>Communicates and collaborates effectively with peers and cross-functional counterparts.</li> </ul> <p>If this role interests you, we invite you to explore our public demo at <a href=\"https://demo.mercury.com\">demo.mercury.com</a>.&nbsp;</p> <p><em>*Mercury is a fintech company, not an FDIC-insured bank. Banking services provided through Choice Financial Group and Column N.A., Members FDIC.</em></p> <p>Mercury values diversity &amp; belonging and is proud to be an Equal Employment Opportunity employer. All individuals seeking employment at Mercury are considered without regard to race, color, religion, national origin, age, sex, marital status, ancestry, physical or mental disability, veteran status, gender identity, sexual orientation, or any other legally protected characteristic. We are committed to providing reasonable accommodations throughout the recruitment process for applicants with disabilities or special needs. If you need assistance, or an accommodation, please let your recruiter know once you are contacted about a role.</p> <p><span>#LI-DNI</span></p><div class=\"content-pay-transparency\"><div class=\"pay-input\"><div class=\"description\"><p><strong>Total Rewards</strong><br>The total rewards package at Mercury includes base salary, equity (stock options/RSUs), and benefits.</p> <p>Our salary and equity ranges are highly competitive wi",
+      "postedAt": "Thu, 03 Dec 2026 18:32:06 +0000",
+      "eligibilityTier": "confirmed",
+      "eligibilityReason": "Worldwide / Asia-friendly remote",
+      "matchScore": 78,
+      "matchReason": "Title is frontend-adjacent · Skills: react, typescript · Signals: spa, remote · Seniority: senior",
+      "matchedBy": "profile-matcher-v1"
+    }
+  ]
+}
