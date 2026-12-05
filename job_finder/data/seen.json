@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T01:34:44.708Z",
+  "updatedAt": "2026-12-05T08:36:13.303Z",
   "jobs": {
     "url:https://job-boards.greenhouse.io/canonical/jobs/5211861": {
       "firstSeen": "2026-11-17",
@@ -810,6 +810,60 @@
       "title": "Senior Full-Stack Engineer",
       "company": "Mercury",
       "url": "https://weworkremotely.com/remote-jobs/mercury-senior-full-stack-engineer"
+    },
+    "url:https://weworkremotely.com/remote-jobs/offerup-engineering-manager-quality-hybrid-bellevue-or-remote-florida": {
+      "firstSeen": "2026-12-05",
+      "title": "Engineering Manager, Quality (Hybrid @ Bellevue or Remote @ Florida)",
+      "company": "OfferUp",
+      "url": "https://weworkremotely.com/remote-jobs/offerup-engineering-manager-quality-hybrid-bellevue-or-remote-florida?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs"
+    },
+    "sid:wwr::https://weworkremotely.com/remote-jobs/offerup-engineering-manager-quality-hybrid-bellevue-or-remote-florida?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs": {
+      "firstSeen": "2026-12-05",
+      "title": "Engineering Manager, Quality (Hybrid @ Bellevue or Remote @ Florida)",
+      "company": "OfferUp",
+      "url": "https://weworkremotely.com/remote-jobs/offerup-engineering-manager-quality-hybrid-bellevue-or-remote-florida?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs"
+    },
+    "tc:engineering manager, quality (hybrid @ bellevue or remote @ florida)|offerup": {
+      "firstSeen": "2026-12-05",
+      "title": "Engineering Manager, Quality (Hybrid @ Bellevue or Remote @ Florida)",
+      "company": "OfferUp",
+      "url": "https://weworkremotely.com/remote-jobs/offerup-engineering-manager-quality-hybrid-bellevue-or-remote-florida?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs"
+    },
+    "url:https://www.arbeitnow.com/jobs/companies/hawk/frontend-engineer-agentic-ai-munich-237317": {
+      "firstSeen": "2026-12-05",
+      "title": "Frontend Engineer - Agentic AI",
+      "company": "Hawk",
+      "url": "https://www.arbeitnow.com/jobs/companies/hawk/frontend-engineer-agentic-ai-munich-237317"
+    },
+    "sid:arbeitnow::frontend-engineer-agentic-ai-munich-237317": {
+      "firstSeen": "2026-12-05",
+      "title": "Frontend Engineer - Agentic AI",
+      "company": "Hawk",
+      "url": "https://www.arbeitnow.com/jobs/companies/hawk/frontend-engineer-agentic-ai-munich-237317"
+    },
+    "tc:frontend engineer - agentic ai|hawk": {
+      "firstSeen": "2026-12-05",
+      "title": "Frontend Engineer - Agentic AI",
+      "company": "Hawk",
+      "url": "https://www.arbeitnow.com/jobs/companies/hawk/frontend-engineer-agentic-ai-munich-237317"
+    },
+    "url:https://www.arbeitnow.nl/jobs/companies/duna/founding-integration-architect-amsterdam-15662": {
+      "firstSeen": "2026-12-05",
+      "title": "(Founding) Integration Architect",
+      "company": "Duna",
+      "url": "https://www.arbeitnow.nl/jobs/companies/duna/founding-integration-architect-amsterdam-15662"
+    },
+    "sid:arbeitnow::founding-integration-architect-amsterdam-15662": {
+      "firstSeen": "2026-12-05",
+      "title": "(Founding) Integration Architect",
+      "company": "Duna",
+      "url": "https://www.arbeitnow.nl/jobs/companies/duna/founding-integration-architect-amsterdam-15662"
+    },
+    "tc:(founding) integration architect|duna": {
+      "firstSeen": "2026-12-05",
+      "title": "(Founding) Integration Architect",
+      "company": "Duna",
+      "url": "https://www.arbeitnow.nl/jobs/companies/duna/founding-integration-architect-amsterdam-15662"
     }
   }
 }

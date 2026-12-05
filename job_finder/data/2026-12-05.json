@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T08:36:13.295Z",
+  "meta": {
+    "fetchedCount": 1106,
+    "freshCount": 1083,
+    "alreadyProcessedCount": 23,
+    "eligibleCount": 208,
+    "droppedCount": 875,
+    "confirmedCount": 1,
+    "verifyCount": 2,
+    "matchedCount": 3,
+    "applyDocsCount": 1,
+    "matcherNote": "local",
+    "refineNote": "Cursor refine failed; local matcher only",
+    "filterNote": "Two-tier Pakistan remote filter + curated ATS + skip already-processed",
+    "errors": [
+      {
+        "source": "ats:ashby:cursor",
+        "error": "https://api.ashbyhq.com/posting-api/job-board/cursor → HTTP 404"
+      }
+    ],
+    "sources": [
+      "remotive",
+      "remoteok",
+      "arbeitnow",
+      "himalayas",
+      "jobicy",
+      "ats",
+      "wwr",
+      "muse"
+    ]
+  },
+  "jobs": [
+    {
+      "id": "https://weworkremotely.com/remote-jobs/offerup-engineering-manager-quality-hybrid-bellevue-or-remote-florida?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+      "source": "wwr",
+      "title": "Engineering Manager, Quality (Hybrid @ Bellevue or Remote @ Florida)",
+      "company": "OfferUp",
+      "url": "https://weworkremotely.com/remote-jobs/offerup-engineering-manager-quality-hybrid-bellevue-or-remote-florida?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+      "location": "Anywhere in the World",
+      "salary": "",
+      "tags": [
+        "Full-Stack Programming",
+        "Full-Time",
+        "weworkremotely"
+      ],
+      "description": "<p> <strong>Headquarters:</strong> Hybrid @ Bellevue or Remote @ Florida </p> <h2><strong>About the role</strong></h2> <p>OfferUp is building with AI at every layer: engineers ship with AI coding agents, AI writes and reviews code, and AI powers features our buyers and sellers use every day. That changes what quality means and how it gets done.</p> <p>We're hiring an Engineering Manager, Quality, reporting to the SVP of Engineering, to lead that shift. Your mission: let engineering move faster without breaking things. You'll turn QA from a gate at the end of the pipeline into a platform that's built into how we ship.</p> <p>You'll own OfferUp's quality strategy end to end: AI-assisted and automated testing, tooling, test environments, release practices, and the metrics that show whether it's working. You'll lead and grow a team of SDETs (Software Development Engineers in Test), and partner closely with Engineering, Product, and Cloud Engineering.</p> <p>This role fits a hands-on leader who uses AI tools daily, has built high-performing QA teams before, and thrives in a fast-moving environment.</p> <h2><strong>What you'll do</strong></h2> <p><strong>Set an AI-first quality strategy</strong></p> <ul> <li>Define and run OfferUp's quality strategy across Web, iOS, Android, Admin, and backend services</li> <li>Move quality \"left\": embed testing into development through AI-generated tests, AI code review, and contract and unit coverage</li> <li>Decide where AI belongs in testing (test generation, triage, flaky-test detection, exploratory testing, visual regression) and where human judgment stays essential</li> </ul> <p><strong>Build quality into the pipeline</strong></p> <ul> <li>Own test automation frameworks, CI/CD quality gates, and test environments with Cloud Engineering</li> <li>Use AI agents to generate, maintain, and self-heal test suites, and cut manual regression time</li> <li>Drive smarter release practices: risk-based testing, feature flags, canary releases, and fast rollback</li> <li>Own release management across web, iOS, Android, and backend: release cadence, go/no-go decisions, app store submissions, hotfix process, post-release health monitoring, and incident management (triage, response, and postmortems)</li> </ul> <p><strong>Ensure quality of AI-powered features</strong></p> <ul> <li>Create evaluation approaches for LLM and ML features (e.g., moderation, search, recommendations), including eval sets, accuracy and safety checks, and regression monitoring</li> <li>Partner with engineering to test non-deterministic behavior and catch model drift</li> </ul> <p><strong>Make quality visible</strong></p> <ul> <li>Define quality metrics and report progress to engineering leadership and the exec team</li> <li>Use AI tooling to speed up bug triage, root-cause analysis, and incident follow-up</li> </ul> <p><strong>Lead and grow the team</strong></p> <ul> <li>Lead, hire, and develop SDETs and QA leaders, partnering with Recruiting</li> <li>Upskill the team on AI tools so they build leverage, not just test cases</li> <li>Coach engineers and managers on quality ownership, so quality is everyone's job</li> </ul> <h2><strong>How we'll measure success</strong></h2> <p>Success means engineering ships more, faster, with fewer surprises in production.</p> <ul> <li><strong>More experiments shipped</strong> without added quality risk</li> <li><strong>Fewer hotfixes and backports</strong> per release</li> <li><strong>Lower escaped-defect rate</strong> and faster time to detect and resolve issues</li> <li><strong>Shorter release cycle</strong>, with manual regression replaced by reliable automation</li> <li><strong>Measurable AI leverage</strong> in testing: share of tests AI-generated or AI-maintained, and time saved</li> </ul> <h2><strong>What you bring</strong></h2> <p><strong>Required</strong></p> <ul> <li>8+ years in quality or software engineering with deep test automation experience, including 5+ years managing teams and managers<",
+      "postedAt": "Fri, 04 Dec 2026 18:32:43 +0000",
+      "eligibilityTier": "confirmed",
+      "eligibilityReason": "Worldwide / Asia-friendly remote",
+      "matchScore": 72,
+      "matchReason": "Title match: vue · Skills: vue · Signals: remote · Seniority: lead",
+      "matchedBy": "profile-matcher-v1"
+    },
+    {
+      "id": "frontend-engineer-agentic-ai-munich-237317",
+      "source": "arbeitnow",
+      "title": "Frontend Engineer - Agentic AI",
+      "company": "Hawk",
+      "url": "https://www.arbeitnow.com/jobs/companies/hawk/frontend-engineer-agentic-ai-munich-237317",
+      "location": "Munich",
+      "salary": "",
+      "tags": [
+        "Engineering & Development"
+      ],
+      "description": "About Us Hawk is the leading provider of AI-supported anti-money laundering and fraud detection technology. Banks and payment providers globally are using Hawk’s powerful combination of traditional rules and explainable AI to improve the effectiveness of their AML compliance and fraud prevention by identifying more crime while maximizing efficiency by reducing false positives. With our solution, we are playing a vital role in the global fight against Money Laundering, Fraud, or the financing of terrorism. We offer a culture of mutual trust, support and passion – while providing individuals with opportunities to grow professionally and make a difference in the world. Your Mission As a Frontend Engineer at Hawk, you will build and maintain the user interface of our agentic AI Investigation Agent. This is the product where compliance analysts configure AI workflows, watch autonomous investigations run, and review, question and act on what the agent concludes. The frontend is a modern TypeScript monorepo made of a host application and a growing set of independently deployable microfrontends. These remotes are designed to be built once and used in two places: our new shadcn/ui-based Investigation Agent and our existing Material UI-based Case Manager. Your job is to understand this codebase deeply, keep it healthy, and ship new features with care, from the component level all the way to how it is built and deployed. What You'll Work On: Features: Build product features end to end in React and TypeScript, such as workflow graph editors, investigation timelines, data-heavy tables and dashboards that make agentic AI output understandable for analysts. Microfrontends: Develop and maintain Module Federation remotes, keep remote/host contracts stable, and make sure features fit into both the Investigation Agent and the MUI-based Case Manager. Design system and data layer: Contribute to our shared shadcn/ui + Tailwind component library (documented in Storybook), and consume our Python/FastAPI backends through OpenAPI-generated clients with TanStack Query and Router. Build, test and deploy: Work in a pnpm + Turborepo monorepo with GitHub Actions CI, Vitest and Playwright tests, and deployments to AWS including per-PR preview environments. Collaboration: Work closely with Product, UX, backend engineers and Data Science, and use AI coding tools such as Claude Code or Cursor as part of your everyday workflow. Your Profile: 3–5 years building and maintaining production React applications, with strong TypeScript and modern React skills (hooks, composition, performance, complex state and forms). Clean frontend architecture: you structure code around features and clear boundaries. You keep UI components presentational and reusable, put data fetching and business logic in hooks and typed API layers, and keep server state separate from local UI state. You prefer composition, small focused components and strict typing, and you treat cross-module contracts as an API. Design-system experience: hands-on work with a component-library approach, ideally shadcn/ui, Radix and Tailwind. Familiarity with Material UI is a strong plus. Microfrontends and delivery: Module Federation or similar runtime composition, shared dependencies and host/remote contracts, plus the build and deployment basics behind them: Vite, monorepos (pnpm workspaces, Turborepo or Nx), CI pipelines (GitHub Actions) Comfort with ambiguity : you're happy working on problems that aren't fully defined yet. You ask the right questions, make sensible assumptions, build a first version and refine it with Product and UX, without waiting for a perfect spec. AI tooling: daily, practical use of AI coding assistants (Claude Code, Cursor, Copilot, etc.). Communication: clear communication in English, and the ability to explain technical decisions to both technical and non-technical colleagues. Bonus: Some Python: enough to read a FastAPI endpoint or Pydantic model, run the backend locally, trace a bug",
+      "postedAt": "2026-12-05T06:40:11.000Z",
+      "remote": false,
+      "eligibilityTier": "verify",
+      "eligibilityReason": "Confirm hires in Pakistan/Asia",
+      "matchScore": 95,
+      "matchReason": "Title match: frontend engineer · Skills: react, typescript, tailwind · Signals: tailwind, spa, design system, component library · Seniority: lead",
+      "matchedBy": "profile-matcher-v1",
+      "cvPdf": "assets/apply/arbeitnow-hawk-frontend-engineer-agentic-ai-frontend-enginee-cv.pdf",
+      "coverLetterPdf": "assets/apply/arbeitnow-hawk-frontend-engineer-agentic-ai-frontend-enginee-cover.pdf",
+      "applyDocSlug": "arbeitnow-hawk-frontend-engineer-agentic-ai-frontend-enginee"
+    },
+    {
+      "id": "founding-integration-architect-amsterdam-15662",
+      "source": "arbeitnow",
+      "title": "(Founding) Integration Architect",
+      "company": "Duna",
+      "url": "https://www.arbeitnow.nl/jobs/companies/duna/founding-integration-architect-amsterdam-15662",
+      "location": "Amsterdam",
+      "salary": "",
+      "tags": [
+        "Growth"
+      ],
+      "description": "At Duna, we see the company as the second product we're building and are continually working to create a transparent, ambitious culture. We want this to be the place where you do your best work. Our mission is to redefine identity for the global economy. We're backed by world-class investors including CapitalG and Index Ventures, as well as founders and executives from companies like Stripe, Adyen, Notion, Remote, Qonto, Framer, Anthropic, Mollie, OpenAI, and Goldman Sachs. Our biggest customers are banks and large fintechs. How Duna fits into their systems is as much a part of the product as the product itself. WHAT YOU'LL BE DOING IN THIS ROLE Design how Duna fits into our customers' systems, from a fintech's API to a bank's legacy stack Sit down with their architects, find the best solutions within contraints, then help build it Lead our forward deployed engineering work, so every integration with our largest customers is a success Shape our API and integration layer based on what you see with customers Build the prototypes, demos and tooling that get customers live faster WHAT WE'RE LOOKING FOR Senior experience designing and building software systems. The title matters less than what you've built You love software architecture, and you're still happy to write code You thrive in front of customers and can earn the trust of a room of senior architects You're comfortable switching between several customers and workstreams in the same day You're happy to travel regularly to meet customers Fluent English. Other languages are a plus Experience with banks, payments or other complex organisations is a strong plus Curiosity Big ambitions Kindness Our current stack includes Node.js + TypeScript, React, Event Sourcing, Express, Postgres, RabbitMQ, Kubernetes, and AWS. You don't need to know all of it, but you should be comfortable reading code and building a working integration against an API. A final note before you apply: please read through our website in detail. You'll find the fundamentals there: what we believe in, how we work, and why we're building this company. We're a remote-first, fast-moving team of builders looking for exceptional people who love to create, build, and ship. Beyond passion and grit, we highly value curiosity, authenticity and kindness. If this sounds like you, we'd love to hear from you! PS. We are looking to hire passionate people from a variety of backgrounds. So even if you don't check all the boxes, we welcome your application! Find more English Speaking Jobs in Netherlands on Arbeitnow",
+      "postedAt": "2026-12-04T21:40:29.000Z",
+      "remote": false,
+      "eligibilityTier": "verify",
+      "eligibilityReason": "Confirm hires in Pakistan/Asia",
+      "matchScore": 56,
+      "matchReason": "Title is frontend-adjacent · Skills: react, typescript, node.js, express · Signals: node.js, express, spa, remote · Seniority: senior",
+      "matchedBy": "profile-matcher-v1"
+    }
+  ]
+}
