@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T08:21:13.934Z",
+  "updatedAt": "2026-12-07T09:10:31.435Z",
   "jobs": {
     "url:https://job-boards.greenhouse.io/canonical/jobs/5211861": {
       "firstSeen": "2026-11-17",
@@ -864,6 +864,60 @@
       "title": "(Founding) Integration Architect",
       "company": "Duna",
       "url": "https://www.arbeitnow.nl/jobs/companies/duna/founding-integration-architect-amsterdam-15662"
+    },
+    "url:https://weworkremotely.com/remote-jobs/keeper-security-senior-frontend-software-engineer-web-vault": {
+      "firstSeen": "2026-12-07",
+      "title": "Senior Frontend Software Engineer, Web Vault",
+      "company": "Keeper Security",
+      "url": "https://weworkremotely.com/remote-jobs/keeper-security-senior-frontend-software-engineer-web-vault?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-front-end-programming-jobs"
+    },
+    "sid:wwr::https://weworkremotely.com/remote-jobs/keeper-security-senior-frontend-software-engineer-web-vault?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-front-end-programming-jobs": {
+      "firstSeen": "2026-12-07",
+      "title": "Senior Frontend Software Engineer, Web Vault",
+      "company": "Keeper Security",
+      "url": "https://weworkremotely.com/remote-jobs/keeper-security-senior-frontend-software-engineer-web-vault?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-front-end-programming-jobs"
+    },
+    "tc:senior frontend software engineer, web vault|keeper security": {
+      "firstSeen": "2026-12-07",
+      "title": "Senior Frontend Software Engineer, Web Vault",
+      "company": "Keeper Security",
+      "url": "https://weworkremotely.com/remote-jobs/keeper-security-senior-frontend-software-engineer-web-vault?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-front-end-programming-jobs"
+    },
+    "url:https://www.arbeitnow.nl/jobs/companies/mendix/frontend-engineer-rotterdam-131483": {
+      "firstSeen": "2026-12-07",
+      "title": "Frontend Engineer",
+      "company": "Mendix",
+      "url": "https://www.arbeitnow.nl/jobs/companies/mendix/frontend-engineer-rotterdam-131483"
+    },
+    "sid:arbeitnow::frontend-engineer-rotterdam-131483": {
+      "firstSeen": "2026-12-07",
+      "title": "Frontend Engineer",
+      "company": "Mendix",
+      "url": "https://www.arbeitnow.nl/jobs/companies/mendix/frontend-engineer-rotterdam-131483"
+    },
+    "tc:frontend engineer|mendix": {
+      "firstSeen": "2026-12-07",
+      "title": "Frontend Engineer",
+      "company": "Mendix",
+      "url": "https://www.arbeitnow.nl/jobs/companies/mendix/frontend-engineer-rotterdam-131483"
+    },
+    "url:https://himalayas.app/companies/interactivated-solutions/jobs/senior-ai-native-full-stack-developer-net-c-react-i-remote-within-europe": {
+      "firstSeen": "2026-12-07",
+      "title": "Senior AI-Native Full-Stack Developer - .NET (C#) + React I Remote within Europe",
+      "company": "Interactivated Solutions",
+      "url": "https://himalayas.app/companies/interactivated-solutions/jobs/senior-ai-native-full-stack-developer-net-c-react-i-remote-within-europe?utm_source=api"
+    },
+    "sid:himalayas::https://himalayas.app/companies/interactivated-solutions/jobs/senior-ai-native-full-stack-developer-net-c-react-i-remote-within-europe?utm_source=api": {
+      "firstSeen": "2026-12-07",
+      "title": "Senior AI-Native Full-Stack Developer - .NET (C#) + React I Remote within Europe",
+      "company": "Interactivated Solutions",
+      "url": "https://himalayas.app/companies/interactivated-solutions/jobs/senior-ai-native-full-stack-developer-net-c-react-i-remote-within-europe?utm_source=api"
+    },
+    "tc:senior ai-native full-stack developer - .net (c#) + react i remote within europe|interactivated solutions": {
+      "firstSeen": "2026-12-07",
+      "title": "Senior AI-Native Full-Stack Developer - .NET (C#) + React I Remote within Europe",
+      "company": "Interactivated Solutions",
+      "url": "https://himalayas.app/companies/interactivated-solutions/jobs/senior-ai-native-full-stack-developer-net-c-react-i-remote-within-europe?utm_source=api"
     }
   }
 }
