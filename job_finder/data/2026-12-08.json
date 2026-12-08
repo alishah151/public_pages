@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T11:26:10.860Z",
+  "meta": {
+    "fetchedCount": 1106,
+    "freshCount": 1084,
+    "alreadyProcessedCount": 22,
+    "eligibleCount": 200,
+    "droppedCount": 884,
+    "confirmedCount": 0,
+    "verifyCount": 1,
+    "matchedCount": 1,
+    "applyDocsCount": 0,
+    "matcherNote": "local",
+    "refineNote": "Cursor refine failed; local matcher only",
+    "filterNote": "Two-tier Pakistan remote filter + curated ATS + skip already-processed",
+    "errors": [
+      {
+        "source": "ats:ashby:cursor",
+        "error": "https://api.ashbyhq.com/posting-api/job-board/cursor → HTTP 404"
+      }
+    ],
+    "sources": [
+      "remotive",
+      "remoteok",
+      "arbeitnow",
+      "himalayas",
+      "jobicy",
+      "ats",
+      "wwr",
+      "muse"
+    ]
+  },
+  "jobs": [
+    {
+      "id": "8007449",
+      "source": "greenhouse",
+      "title": "Senior/Staff Applied Research Software Engineer",
+      "company": "Twilio",
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/8007449",
+      "location": "Remote - India",
+      "salary": "",
+      "tags": [
+        "Engineering",
+        "Remote - India",
+        "greenhouse"
+      ],
+      "description": "<div class=\"content-intro\"><p><strong>Who we are&nbsp;</strong></p> <p>At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to<a class=\"c-link\" href=\"https://customers.twilio.com/\" target=\"_blank\" data-stringify-link=\"https://customers.twilio.com/\" data-sk=\"tooltip_parent\">&nbsp;hundreds of thousands of businesses&nbsp;</a>and empower millions of developers worldwide to craft personalized customer experiences.</p> <p>Our dedication to <a class=\"c-link\" href=\"https://www.twilio.com/en-us/blog/open-work\" target=\"_blank\" data-stringify-link=\"https://www.twilio.com/en-us/blog/open-work\" data-sk=\"tooltip_parent\">remote-first work</a>, and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands.<br><span style=\"color: rgb(255, 255, 255);\">.</span></p> <p><strong>Hiring and how we work</strong></p> <p>We use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions!&nbsp;</p> <p>Also, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings.<br><span style=\"color: rgb(255, 255, 255);\">.</span><strong> </strong></p></div><p><strong>See yourself at Twilio</strong></p> <p>Join the team as Twilio's next Staff Applied Software Research Engineer for Emerging Technologies.</p> <p><strong>About the job</strong></p> <p>This position is needed to contribute hands-on technical expertise, collaborate on rapid prototyping, and develop innovative solutions as part of Twilio’s incubation team. As a Staff Applied Software Research Engineer, you’ll work closely with cross-functional partners to design and build new product ideas, leveraging modern technologies and your problem-solving abilities. This is a high-impact opportunity for growth and learning, helping Twilio experiment and stay ahead in the evolving tech landscape.</p> <p><strong>Responsibilities</strong></p> <p>In this role, you’ll:</p> <ul> <li>Design, develop, and implement prototypes and production-ready solutions.</li> <li>Collaborate with team members to experiment with AI, machine learning, and emerging technologies.</li> <li>Participate in code reviews and contribute to continuous improvement of engineering best practices.</li> <li>Communicate progress and technical concepts to stakeholders and peers.</li> <li>Adapt quickly to feedback and changing requirements in a fast-paced environment.</li> </ul> <p><strong>Qualifications&nbsp;</strong></p> <p>Twilio values diverse experiences from all kinds of industries, and we encourage everyone who meets the required qualifications to apply. If your career is just starting or hasn't followed a traditional path, don't let that stop you from considering Twilio. We are always looking for people who will bring something new to the table!</p> <p><strong>*Required:</strong></p> <ul> <li>Bachelor’s degree in Computer Science, Engineering, or a related field, or equivalent experience.</li> <li>5+ years of professional full stack software development experience.</li> <li>Proficiency across modern programming languages such as JavaScript, Python, or Java.</li> <li>Experience building applications using front-end (React, Angular) and/or back-end (Node.js, Springboot) frameworks.</li> <li>Solid understanding of database technologies (SQL or NoSQL).</li> <li>Strong problem-solving skills and a collaborative mindset.</li> <li>Effective communication skills for technical discussions.</li> <li>Next-Gen Workflow: Mastery of an agentic coding operating model; highly effective at leveraging advanced dev tools, Model Context Protocol (MC",
+      "postedAt": "2026-12-08T01:27:52-05:00",
+      "ats": "greenhouse",
+      "companySlug": "twilio",
+      "eligibilityTier": "verify",
+      "eligibilityReason": "Confirm hires in Pakistan/Asia",
+      "matchScore": 74,
+      "matchReason": "Title is frontend-adjacent · Skills: react, node.js, javascript · Signals: node.js, spa, remote · Seniority: senior",
+      "matchedBy": "profile-matcher-v1"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T09:10:31.435Z",
+  "updatedAt": "2026-12-08T11:26:10.871Z",
   "jobs": {
     "url:https://job-boards.greenhouse.io/canonical/jobs/5211861": {
       "firstSeen": "2026-11-17",
@@ -918,6 +918,24 @@
       "title": "Senior AI-Native Full-Stack Developer - .NET (C#) + React I Remote within Europe",
       "company": "Interactivated Solutions",
       "url": "https://himalayas.app/companies/interactivated-solutions/jobs/senior-ai-native-full-stack-developer-net-c-react-i-remote-within-europe?utm_source=api"
+    },
+    "url:https://job-boards.greenhouse.io/twilio/jobs/8007449": {
+      "firstSeen": "2026-12-08",
+      "title": "Senior/Staff Applied Research Software Engineer",
+      "company": "Twilio",
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/8007449"
+    },
+    "sid:greenhouse::8007449": {
+      "firstSeen": "2026-12-08",
+      "title": "Senior/Staff Applied Research Software Engineer",
+      "company": "Twilio",
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/8007449"
+    },
+    "tc:senior/staff applied research software engineer|twilio": {
+      "firstSeen": "2026-12-08",
+      "title": "Senior/Staff Applied Research Software Engineer",
+      "company": "Twilio",
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/8007449"
     }
   }
 }
