@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T12:07:48.626Z",
+  "meta": {
+    "fetchedCount": 1093,
+    "freshCount": 1071,
+    "alreadyProcessedCount": 22,
+    "eligibleCount": 197,
+    "droppedCount": 874,
+    "confirmedCount": 1,
+    "verifyCount": 2,
+    "matchedCount": 3,
+    "applyDocsCount": 0,
+    "matcherNote": "local",
+    "refineNote": "Cursor refine failed; local matcher only",
+    "filterNote": "Two-tier Pakistan remote filter + curated ATS + skip already-processed",
+    "errors": [
+      {
+        "source": "ats:ashby:cursor",
+        "error": "https://api.ashbyhq.com/posting-api/job-board/cursor → HTTP 404"
+      }
+    ],
+    "sources": [
+      "remotive",
+      "remoteok",
+      "arbeitnow",
+      "himalayas",
+      "jobicy",
+      "ats",
+      "wwr",
+      "muse"
+    ]
+  },
+  "jobs": [
+    {
+      "id": "https://weworkremotely.com/remote-jobs/mercury-software-engineer-ai-experiences?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+      "source": "wwr",
+      "title": "Software Engineer - AI Experiences",
+      "company": "Mercury",
+      "url": "https://weworkremotely.com/remote-jobs/mercury-software-engineer-ai-experiences?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+      "location": "Anywhere in the World",
+      "salary": "",
+      "tags": [
+        "Full-Stack Programming",
+        "Full-Time",
+        "weworkremotely"
+      ],
+      "description": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/7552/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" /> <p> <strong>Headquarters:</strong> San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States </p> <p>In 1965, an engineer in Scotland was given a mundane task with a tricky problem to it - banks wanted to close on Saturdays and still serve customers, but they didn’t know how to solve authentication of the right user. James Goodfellow, working at Smiths Industries, uncovered the insight that you needed something you have (a card) and something you know (a PIN). Because someone told him they could only remember 4 digits instead of his proposed 6, today over 3 million ATMs use a card+4 digit PIN over 60 years later.&nbsp;</p> <p>Like the ATM, Mercury is building technology that pushes forward financial interfaces for the long term. Command is Mercury's LLM-powered financial assistant, launched to all customers in June 2026. It lets users understand their finances and take action in plain language, from asking about cash flow to sending payments, issuing cards, and managing invoices. With the product now in customers' hands, the work is to evolve it, extend its capabilities, and find new ways to leverage LLMs to give Mercury customers a more powerful banking* experience.</p> <h3><strong>What You'll Do:</strong></h3> <ul> <li>Ship new capabilities users love</li> <li>Feel a strong sense of product ownership and actively seek responsibility – help design and ship new Command skills</li> <li>Partner with product and compliance teams to define what \"working correctly\" means for each new capability, then build the tests that prove it</li> <li>Join a small but mighty team of experienced product and AI engineers building the future of Mercury</li> <li>This list is illustrative. Command is a product in motion and priorities will shift as we learn. The right person should be comfortable working in ambiguity, in a scrappy startup environment</li> </ul> <h3><strong>The Ideal Candidate:</strong></h3> <ul> <li>Has 1-4 years of backend or full-stack development experience, with knowledge of or excitement to learn Haskell, React, TypeScript, and Redux</li> <li>Experience building LLM powered products</li> <li>A builder who is passionately product-minded and has experience building and shipping new products</li> <li>Empathizes with users and can channel their perspective to build lovable products</li> <li>Can balance tradeoffs and find creative solutions to accomplish goals</li> <li>Actively incorporates AI tools into their workflow and is excited about leveraging them to amplify their impact — whether that's accelerating development, improving code quality, or finding creative solutions to hard problems</li> </ul> <p>If this role interests you, we invite you to explore our public demo at <a href=\"http://demo.mercury.com\">demo.mercury.com</a>.</p> <p>Mercury values diversity &amp; belonging and is proud to be an Equal Employment Opportunity employer. All individuals seeking employment at Mercury are considered without regard to race, color, religion, national origin, age, sex, marital status, ancestry, physical or mental disability, veteran status, gender identity, sexual orientation, or any other legally protected characteristic. We are committed to providing reasonable accommodations throughout the recruitment process for applicants with disabilities or special needs. If you need assistance, or an accommodation, please let your recruiter know once you are contacted about a role.</p> <p>#LI-RA1</p><div class=\"content-pay-transparency\"><div class=\"pay-input\"><div class=\"description\"><p><strong>Total Rewards</strong><br>The total rewards package at Mercury includes base salary, equity (stock options/RSUs), and benefits.</p> <p>Our salary and equity ranges are highly competitive within the SaaS and fintech industry and are updated regularly using the most reliable compensation survey data f",
+      "postedAt": "Wed, 09 Dec 2026 06:02:04 +0000",
+      "eligibilityTier": "confirmed",
+      "eligibilityReason": "Worldwide / Asia-friendly remote",
+      "matchScore": 60,
+      "matchReason": "Title is frontend-adjacent · Skills: react, typescript · Signals: spa, remote · Remote-friendly",
+      "matchedBy": "profile-matcher-v1"
+    },
+    {
+      "id": "full-stack-entwicklerin-berlin-105224",
+      "source": "arbeitnow",
+      "title": "Full-Stack Entwickler:in (m/w/d)",
+      "company": "KassenKompass GmbH",
+      "url": "https://www.arbeitnow.com/jobs/companies/kassenkompass-gmbh/full-stack-entwicklerin-berlin-105224",
+      "location": "Berlin",
+      "salary": "",
+      "tags": [
+        "Remote",
+        "Software Development"
+      ],
+      "description": "Über uns: KassenKompass findet deine beste gesetzliche Krankenkasse – kostenlos in 3 Minuten – und den passenden Zusatzschutz. Für unsere Web-Plattform und unsere neue KassenKompass-App suchen wir dich im Rahmen eines befristeten Arbeitsvertrags als Full-Stack Entwickler:in, die/der unser Produkt technisch voranbringt. Aufgaben: Du entwickelst neue Features im Frontend und Backend (Web und App) – von der Idee bis zum Livegang. Du baust unsere KI Beratung. Du sorgst für Qualität: Tests, Code-Reviews und saubere Dokumentation. Du nutzt KI-Werkzeuge sinnvoll, um schneller und besser zu entwickeln Du arbeitest eng mit Gründern, Vertrieb und Marketing zusammen und bringst eigene Ideen ein. Qualifikation: Du liebst es zu programmieren und denkst out of the box! Du gibst VOLLGAS! Mehrjährige Erfahrung als Full-Stack Entwickler:in (z. B. TypeScript/JavaScript, React bzw. React Native, Node.js oder Python). Du programmierst sicher klassisch und bist Profi mit KI z. B. Claude Code: Du kannst beides und weißt, wann was passt. Erfahrung mit Datenbanken, REST-APIs, Git und Cloud-Hosting. Verantwortungsbewusster Umgang mit Daten und Sicherheit Macher-Mentalität: Du übernimmst Verantwortung und setzt Dinge selbstständig um. Benefits: Echter Einfluss auf Technik und Produkt. Arbeit mit modernen Werkzeugen, KI. 100 % remote aus ganz Deutschland, Treffen im Team in Hamburg nach Absprache. Kurze Entscheidungswege direkt mit den Gründern. Flexible Arbeitszeiten. Bekannt aus „Die Höhle der Löwen“: ein Produkt, das viele Menschen nutzen. Deine Ansprechpartnerin ist Fiona Jasmut. Wir freuen uns darauf, dich kennenzulernen! Find Jobs in Germany on Arbeitnow",
+      "postedAt": "2026-12-09T10:01:25.000Z",
+      "remote": true,
+      "eligibilityTier": "verify",
+      "eligibilityReason": "Confirm hires in Pakistan/Asia",
+      "matchScore": 58,
+      "matchReason": "Title is frontend-adjacent · Skills: react, typescript, node.js, javascript · Signals: node.js, remote · Remote-friendly",
+      "matchedBy": "profile-matcher-v1"
+    },
+    {
+      "id": "full-stack-product-engineer-typescript-zurich-205555",
+      "source": "arbeitnow",
+      "title": "Full-stack Product Engineer - TypeScript",
+      "company": "Everyman Health",
+      "url": "https://www.arbeitnow.ch/jobs/companies/everyman-health/full-stack-product-engineer-typescript-zurich-205555",
+      "location": "Zürich",
+      "salary": "",
+      "tags": [
+        "Engineering"
+      ],
+      "description": "TL;DR Full-stack Product Engineer at Everyman Health, owning core features end to end TypeScript stack with React, tRPC and PostgreSQL Projects like a mobile app, secure multi-participant chat and pharmacy inventory tracking Product-minded, high agency, solid production experience, uses LLMs without giving up clear reasoning Small, experienced team (Google/Stripe/Oxford) with minimal process and meetings Remote (CET ±2h) or hybrid in Zurich About Us Everyman Health is a fast-growing company building an approachable, digital-first medical practice in Switzerland 🇨🇭 to support men and women (under the Everywoman brand) with science-backed end-to-end treatments in their pursuit of health and performance. We are a small team of experienced builders driven by a desire to deliver effective, high-quality health outcomes at scale. We value the ability to do deep, focused work. We use LLMs extensively without relinquishing human reasoning. We value kindness. We move fast. Everyman is backed by an experienced founding and product team with roots at Google, McKinsey, Stripe, Tidal, Oviva and Numan. The Role As a Product Engineer, you will own the end-to-end execution of core product features across our entire application. Your mission is to ship robust, useful, and intuitive user experiences end-to-end. You will sit at the intersection of frontend product, internal operations, and backend services. You will leverage our end-to-end TypeScript stack to move fast without breaking things. This requires sharp UX intuition combined with solid software engineering foundations. What You'll Do End-to-end feature development: Write and maintain production-ready full-stack application code using TypeScript, React, tRPC, and PostgreSQL. This might include wrapping our patient SPA into a polished mobile app, implementing a secure multi-participant chat, or developing an inventory tracking system for our pharmacy partners. Database evolution: Design clean, performant relational database schemas and manage data migrations with high confidence. Refactor with purpose: Pragmatically upgrade parts of our codebase as our patterns evolve, ensuring it remains easy to reason about. Who You Are Product-minded builder: You care deeply about creating robust and useful software which delights users and serves the business. Broad production experience: You have hands-on production experience with TypeScript, Node.js, React, SQL, and modern API architectures. Driven by reasoning: You use LLMs and modern tools to accelerate your work without abdicating your responsibility to reason clearly about both the user experience and the code. High agency: You manifest determination to make things happen, sustained over long periods of time. You thrive with a high degree of autonomy and can make thoughtful product decisions in the face of uncertain trade-offs. STEM degree: You have proven your ability to learn complex topics and reason clearly about problems with objectively correct solutions. Bonus Points Experience running a product as a one-man-band. Experience with mobile app development. Experience with logistics and order management. Experience integrating LLMs into products. What We Offer End-to-end ownership and a high degree of autonomy. Work with a small, experienced engineering team (Google/Stripe/Oxford) with a minimum of process and meetings. Remote work in CET +/- 2h or hybrid work in Zurich. Have real impact and help thousands of people take back control of their health We are looking forward to your application 🚀 Find Jobs in Switzerland on Arbeitnow",
+      "postedAt": "2026-12-08T15:40:31.000Z",
+      "remote": false,
+      "eligibilityTier": "verify",
+      "eligibilityReason": "Confirm hires in Pakistan/Asia",
+      "matchScore": 58,
+      "matchReason": "Title match: typescript · Skills: react, typescript, node.js · Signals: node.js, spa, performance, remote · Remote-friendly",
+      "matchedBy": "profile-matcher-v1"
+    }
+  ]
+}

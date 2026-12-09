@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T11:26:10.871Z",
+  "updatedAt": "2026-12-09T12:07:48.637Z",
   "jobs": {
     "url:https://job-boards.greenhouse.io/canonical/jobs/5211861": {
       "firstSeen": "2026-11-17",
@@ -936,6 +936,60 @@
       "title": "Senior/Staff Applied Research Software Engineer",
       "company": "Twilio",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8007449"
+    },
+    "url:https://weworkremotely.com/remote-jobs/mercury-software-engineer-ai-experiences": {
+      "firstSeen": "2026-12-09",
+      "title": "Software Engineer - AI Experiences",
+      "company": "Mercury",
+      "url": "https://weworkremotely.com/remote-jobs/mercury-software-engineer-ai-experiences?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs"
+    },
+    "sid:wwr::https://weworkremotely.com/remote-jobs/mercury-software-engineer-ai-experiences?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs": {
+      "firstSeen": "2026-12-09",
+      "title": "Software Engineer - AI Experiences",
+      "company": "Mercury",
+      "url": "https://weworkremotely.com/remote-jobs/mercury-software-engineer-ai-experiences?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs"
+    },
+    "tc:software engineer - ai experiences|mercury": {
+      "firstSeen": "2026-12-09",
+      "title": "Software Engineer - AI Experiences",
+      "company": "Mercury",
+      "url": "https://weworkremotely.com/remote-jobs/mercury-software-engineer-ai-experiences?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs"
+    },
+    "url:https://www.arbeitnow.com/jobs/companies/kassenkompass-gmbh/full-stack-entwicklerin-berlin-105224": {
+      "firstSeen": "2026-12-09",
+      "title": "Full-Stack Entwickler:in (m/w/d)",
+      "company": "KassenKompass GmbH",
+      "url": "https://www.arbeitnow.com/jobs/companies/kassenkompass-gmbh/full-stack-entwicklerin-berlin-105224"
+    },
+    "sid:arbeitnow::full-stack-entwicklerin-berlin-105224": {
+      "firstSeen": "2026-12-09",
+      "title": "Full-Stack Entwickler:in (m/w/d)",
+      "company": "KassenKompass GmbH",
+      "url": "https://www.arbeitnow.com/jobs/companies/kassenkompass-gmbh/full-stack-entwicklerin-berlin-105224"
+    },
+    "tc:full-stack entwickler:in (m/w/d)|kassenkompass gmbh": {
+      "firstSeen": "2026-12-09",
+      "title": "Full-Stack Entwickler:in (m/w/d)",
+      "company": "KassenKompass GmbH",
+      "url": "https://www.arbeitnow.com/jobs/companies/kassenkompass-gmbh/full-stack-entwicklerin-berlin-105224"
+    },
+    "url:https://www.arbeitnow.ch/jobs/companies/everyman-health/full-stack-product-engineer-typescript-zurich-205555": {
+      "firstSeen": "2026-12-09",
+      "title": "Full-stack Product Engineer - TypeScript",
+      "company": "Everyman Health",
+      "url": "https://www.arbeitnow.ch/jobs/companies/everyman-health/full-stack-product-engineer-typescript-zurich-205555"
+    },
+    "sid:arbeitnow::full-stack-product-engineer-typescript-zurich-205555": {
+      "firstSeen": "2026-12-09",
+      "title": "Full-stack Product Engineer - TypeScript",
+      "company": "Everyman Health",
+      "url": "https://www.arbeitnow.ch/jobs/companies/everyman-health/full-stack-product-engineer-typescript-zurich-205555"
+    },
+    "tc:full-stack product engineer - typescript|everyman health": {
+      "firstSeen": "2026-12-09",
+      "title": "Full-stack Product Engineer - TypeScript",
+      "company": "Everyman Health",
+      "url": "https://www.arbeitnow.ch/jobs/companies/everyman-health/full-stack-product-engineer-typescript-zurich-205555"
     }
   }
 }
