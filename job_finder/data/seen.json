@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T12:07:48.637Z",
+  "updatedAt": "2026-12-10T14:55:26.280Z",
   "jobs": {
     "url:https://job-boards.greenhouse.io/canonical/jobs/5211861": {
       "firstSeen": "2026-11-17",
@@ -990,6 +990,42 @@
       "title": "Full-stack Product Engineer - TypeScript",
       "company": "Everyman Health",
       "url": "https://www.arbeitnow.ch/jobs/companies/everyman-health/full-stack-product-engineer-typescript-zurich-205555"
+    },
+    "url:https://weworkremotely.com/remote-jobs/mercury-software-engineer-product": {
+      "firstSeen": "2026-12-10",
+      "title": "Software Engineer - Product",
+      "company": "Mercury",
+      "url": "https://weworkremotely.com/remote-jobs/mercury-software-engineer-product?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs"
+    },
+    "sid:wwr::https://weworkremotely.com/remote-jobs/mercury-software-engineer-product?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs": {
+      "firstSeen": "2026-12-10",
+      "title": "Software Engineer - Product",
+      "company": "Mercury",
+      "url": "https://weworkremotely.com/remote-jobs/mercury-software-engineer-product?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs"
+    },
+    "tc:software engineer - product|mercury": {
+      "firstSeen": "2026-12-10",
+      "title": "Software Engineer - Product",
+      "company": "Mercury",
+      "url": "https://weworkremotely.com/remote-jobs/mercury-software-engineer-product?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs"
+    },
+    "url:https://www.arbeitnow.co.uk/jobs/companies/iwoca/senior-full-stack-engineer-new-customers-london-201451": {
+      "firstSeen": "2026-12-10",
+      "title": "Senior Full-Stack Engineer - New Customers",
+      "company": "iwoca",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/iwoca/senior-full-stack-engineer-new-customers-london-201451"
+    },
+    "sid:arbeitnow::senior-full-stack-engineer-new-customers-london-201451": {
+      "firstSeen": "2026-12-10",
+      "title": "Senior Full-Stack Engineer - New Customers",
+      "company": "iwoca",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/iwoca/senior-full-stack-engineer-new-customers-london-201451"
+    },
+    "tc:senior full-stack engineer - new customers|iwoca": {
+      "firstSeen": "2026-12-10",
+      "title": "Senior Full-Stack Engineer - New Customers",
+      "company": "iwoca",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/iwoca/senior-full-stack-engineer-new-customers-london-201451"
     }
   }
 }

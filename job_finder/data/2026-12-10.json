@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T14:55:26.269Z",
+  "meta": {
+    "fetchedCount": 1099,
+    "freshCount": 1079,
+    "alreadyProcessedCount": 20,
+    "eligibleCount": 201,
+    "droppedCount": 878,
+    "confirmedCount": 1,
+    "verifyCount": 1,
+    "matchedCount": 2,
+    "applyDocsCount": 0,
+    "matcherNote": "local",
+    "refineNote": "Cursor refine failed; local matcher only",
+    "filterNote": "Two-tier Pakistan remote filter + curated ATS + skip already-processed",
+    "errors": [
+      {
+        "source": "ats:ashby:cursor",
+        "error": "https://api.ashbyhq.com/posting-api/job-board/cursor → HTTP 404"
+      }
+    ],
+    "sources": [
+      "remotive",
+      "remoteok",
+      "arbeitnow",
+      "himalayas",
+      "jobicy",
+      "ats",
+      "wwr",
+      "muse"
+    ]
+  },
+  "jobs": [
+    {
+      "id": "https://weworkremotely.com/remote-jobs/mercury-software-engineer-product?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+      "source": "wwr",
+      "title": "Software Engineer - Product",
+      "company": "Mercury",
+      "url": "https://weworkremotely.com/remote-jobs/mercury-software-engineer-product?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+      "location": "Anywhere in the World",
+      "salary": "",
+      "tags": [
+        "Full-Stack Programming",
+        "Full-Time",
+        "weworkremotely"
+      ],
+      "description": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/7552/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" /> <p> <strong>Headquarters:</strong> San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States </p> <p>Since the dawn of aviation, pilots have faced the constant challenge of air resistance, much like sailors navigating the friction of water. Amidst this relentless struggle, the <em>trim tab</em> emerges as an ingenious yet understated marvel. Just as the wheel revolutionized transportation by easing movement over land, the <em>trim tab</em> simplifies flight, allowing for smoother navigation through the skies. It embodies the elegance of simplicity in engineering, transforming the demanding task of controlling an aircraft into a more graceful and manageable endeavor.</p> <p>At Mercury, we are committed to crafting an exceptional banking* experience for startups. Our team is passionately focused on ensuring our product not only meets but anticipates the needs of our customers.</p> <p>Our product engineering group is growing and we’re looking to hire backend and full-stack engineers. We’re a team of pragmatic, product-minded engineers motivated by the desire to create lovable products that rescue our customers from frustrating, expensive legacy industry tools.&nbsp;</p> <p><strong>As part of this role, you will:</strong></p> <ul> <li>Feel a strong sense of product ownership and actively seek responsibility – we often self-organize on small/medium projects, and we want someone excited to help shape and build Mercury’s future.</li> <li>Work in an autonomous environment on a close-knit team, with a “startup within a startup” feel.</li> <li>Partner closely with designers and product leaders to ship lovable experiences. We want to transcend the status quo for banking and fintech software, and many of our customers are startups and appreciate our slick, magical designs.</li> <li>Join a small but mighty team of experienced product engineers within one of our Mercury product groups (Banking, Everyday Experiences, Expansion, Risk).&nbsp;</li> </ul> <p><strong>The ideal candidate for the role:</strong></p> <ul> <li>Has 1-4 years of backend or full-stack development experience, with knowledge of or excitement to learn Haskell, React, TypeScript, and Redux.</li> <li>Is passionately product-minded and has experience building and shipping new products.</li> <li>Empathizes with users and can channel their perspective to build lovable products.</li> <li>Can balance tradeoffs and find creative solutions to accomplish goals.</li> <li>Actively incorporates AI tools into their workflow and is excited about leveraging them to amplify their impact — whether that's accelerating development, improving code quality, or finding creative solutions to hard problems.</li> <li>Communicates and collaborates effectively with peers and cross-functional counterparts.</li> </ul> <p>If this role interests you, we invite you to explore our public demo at <a href=\"https://demo.mercury.com\">demo.mercury.com</a>.&nbsp;</p> <p><em>*Mercury is a fintech company, not an FDIC-insured bank. Banking services provided through Choice Financial Group and Column N.A., Members FDIC.</em></p> <p>Mercury values diversity &amp; belonging and is proud to be an Equal Employment Opportunity employer. All individuals seeking employment at Mercury are considered without regard to race, color, religion, national origin, age, sex, marital status, ancestry, physical or mental disability, veteran status, gender identity, sexual orientation, or any other legally protected characteristic. We are committed to providing reasonable accommodations throughout the recruitment process for applicants with disabilities or special needs. If you need assistance, or an accommodation, please let your recruiter know once you are contacted about a role.</p> <p><span>#LI-DNI</span></p><div class=\"content-pay-transparency\"><div class=\"pay-input\"><div c",
+      "postedAt": "Wed, 09 Dec 2026 18:32:26 +0000",
+      "eligibilityTier": "confirmed",
+      "eligibilityReason": "Worldwide / Asia-friendly remote",
+      "matchScore": 78,
+      "matchReason": "Title is frontend-adjacent · Skills: react, typescript · Signals: spa, remote · Seniority: lead",
+      "matchedBy": "profile-matcher-v1"
+    },
+    {
+      "id": "senior-full-stack-engineer-new-customers-london-201451",
+      "source": "arbeitnow",
+      "title": "Senior Full-Stack Engineer - New Customers",
+      "company": "iwoca",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/iwoca/senior-full-stack-engineer-new-customers-london-201451",
+      "location": "London",
+      "salary": "",
+      "tags": [
+        "Software Engineering and Tech"
+      ],
+      "description": "Senior Full-Stack Engineer - New Customers Team Hybrid in London / Remote within the UK We’re looking for a Senior Full-Stack Engineer You'll build how new businesses become iwoca customers – the application they fill in, the checks they go through, and the offer they get. You'll work across the stack, with most of your time on the back end. The company Small businesses move fast. Opportunities often don’t wait, and cash flow pressures can appear overnight. To keep going, and growing, SMEs need finance that’s as flexible and responsive as they are. That's why we built iwoca. Our smart technology, data science and five-star customer service ensures business owners can act with the speed, confidence and control they need, exactly when it's needed. We’ve already cleared the way for 100,000 businesses with more than £4 billion in funding. Our passionate team is driven to help even more SMEs succeed, through access to better finance and other services that make running a business easier. Our ultimate mission is to support one million SMEs in their defining moments, creating lasting impact for the communities and economies they drive. The team The New Customers team owns everything from a business's first application to a funded loan: the application flow, the logic that routes each application, the documents we ask customers for, and the models that set loan amounts and pricing. Its measure of success is the customer lifetime value it adds between sign-up and first loan. The team sets its own goals and direction. It brings together engineers, data scientists, and product and strategy people. It partners closely with credit risk on the trade-offs behind every lending decision. Knowledge sharing is central to how the team works, supported by regular forums to share findings, and dedicated research and development time. The role As a Senior Full-Stack Engineer, you'll spend most of your time building. The team is moving its offer logic out of a legacy monolith into a new service. It's the biggest change in a decade to the system behind iwoca's lending decisions. You'll help build its next phase. Ownership. You'll own projects end to end, from working out what's needed with product and data science to running what you ship in production. You'll have a say in what the team builds and how. Technical complexity. You'll build the team's part of the new service, which turns models and rules into a lending decision and optimises each offer across amount, duration, fee, and interest rate. You'll keep it reliable, easy to change as the models evolve, and able to show how it reached each decision. You'll also build the application journey customers see. Experimentation and learning. You'll build the systems that let data scientists test new models on live applications. Some experiments run for years, until each loan reaches the end of its term. You'll see the long-term results of the team's lending decisions. Influence. You'll shape the team's technical decisions through design discussions, code review, and clear writing. Growth. You'll help other engineers grow through pairing and review. As the team grows, there's room to take on technical leadership. The requirements Essential: Backend engineering . You have deep expertise in Python and Django. You've designed, built, and run customer-facing backend systems in production. Databases. You've worked with databases in production, such as PostgreSQL. You understand query performance and how to change a schema safely. APIs. You've built APIs that other teams rely on, kept them reliable, and documented them well. Frontend engineering. You've built production features in React and TypeScript. Ownership. You've taken projects from design to release, and kept them working after launch. You balance shipping fast with keeping the system healthy. Commercial or product thinking. You take a business goal, get to the root of what's needed and why, and turn it into a technical plan. You can explain a trade-o",
+      "postedAt": "2026-12-10T12:40:19.000Z",
+      "remote": false,
+      "eligibilityTier": "verify",
+      "eligibilityReason": "Confirm hires in Pakistan/Asia",
+      "matchScore": 56,
+      "matchReason": "Title is frontend-adjacent · Skills: react, typescript · Signals: performance, remote · Seniority: senior",
+      "matchedBy": "profile-matcher-v1"
+    }
+  ]
+}
