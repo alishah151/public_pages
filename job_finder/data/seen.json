@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T13:58:42.054Z",
+  "updatedAt": "2026-12-14T15:00:10.560Z",
   "jobs": {
     "url:https://job-boards.greenhouse.io/canonical/jobs/5211861": {
       "firstSeen": "2026-11-17",
@@ -1026,6 +1026,24 @@
       "title": "Senior Full-Stack Engineer - New Customers",
       "company": "iwoca",
       "url": "https://www.arbeitnow.co.uk/jobs/companies/iwoca/senior-full-stack-engineer-new-customers-london-201451"
+    },
+    "url:https://www.arbeitnow.fr/jobs/companies/doctrine/experienced-senior-fullstack-engineer-squad-scribe-paris-332842": {
+      "firstSeen": "2026-12-14",
+      "title": "Experienced/Senior Fullstack Engineer - Squad Scribe",
+      "company": "Doctrine",
+      "url": "https://www.arbeitnow.fr/jobs/companies/doctrine/experienced-senior-fullstack-engineer-squad-scribe-paris-332842"
+    },
+    "sid:arbeitnow::experienced-senior-fullstack-engineer-squad-scribe-paris-332842": {
+      "firstSeen": "2026-12-14",
+      "title": "Experienced/Senior Fullstack Engineer - Squad Scribe",
+      "company": "Doctrine",
+      "url": "https://www.arbeitnow.fr/jobs/companies/doctrine/experienced-senior-fullstack-engineer-squad-scribe-paris-332842"
+    },
+    "tc:experienced/senior fullstack engineer - squad scribe|doctrine": {
+      "firstSeen": "2026-12-14",
+      "title": "Experienced/Senior Fullstack Engineer - Squad Scribe",
+      "company": "Doctrine",
+      "url": "https://www.arbeitnow.fr/jobs/companies/doctrine/experienced-senior-fullstack-engineer-squad-scribe-paris-332842"
     }
   }
 }
