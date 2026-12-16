@@ -1,18 +1,18 @@
 {
   "date": "2026-12-16",
-  "generatedAt": "2026-12-15T19:54:23.001Z",
+  "generatedAt": "2026-12-16T11:58:15.417Z",
   "meta": {
-    "fetchedCount": 1102,
-    "freshCount": 1082,
+    "fetchedCount": 1089,
+    "freshCount": 1069,
     "alreadyProcessedCount": 20,
-    "eligibleCount": 203,
-    "droppedCount": 879,
+    "eligibleCount": 212,
+    "droppedCount": 857,
     "confirmedCount": 0,
-    "verifyCount": 0,
-    "matchedCount": 0,
+    "verifyCount": 2,
+    "matchedCount": 2,
     "applyDocsCount": 0,
     "matcherNote": "local",
-    "refineNote": "No jobs to refine",
+    "refineNote": "Cursor refine failed; local matcher only",
     "filterNote": "Two-tier Pakistan remote filter + curated ATS + skip already-processed",
     "errors": [
       {
@@ -31,5 +31,50 @@
       "muse"
     ]
   },
-  "jobs": []
+  "jobs": [
+    {
+      "id": "freelance-senior-drupal-front-end-developer-remote-berlin-110898",
+      "source": "arbeitnow",
+      "title": "Freelance Senior Drupal Front-end Developer (m/f/d), remote",
+      "company": "B-works",
+      "url": "https://www.arbeitnow.com/jobs/companies/b-works/freelance-senior-drupal-front-end-developer-remote-berlin-110898",
+      "location": "Berlin",
+      "salary": "",
+      "tags": [
+        "Remote",
+        "Web Development"
+      ],
+      "description": "The project B-works is a Swiss digital agency focused on Drupal, founded in 2016 and based in Cham. We build, migrate and operate websites for organisations in the public and private sector, among them Kantonsspital Baden. We are bidding for a multi-year contract with a public-sector client in the EU: the one-to-one rebuild of a large website in Drupal, the full content migration from the existing CMS, and support for up to four years. For this project we are putting together a team of five: back-end lead, back-end developer, front-end developer, tester and operations engineer. Project lead and all client communication sit with B-works. Scale: about 1'450 pages in German and English, 3'700 data objects (people, publications, news, events) and 18 GB of assets Stack: current Drupal major version, Canvas (Experience Builder) for page editing, Migrate API, Search API, OpenID Connect, REST and JSON:API Dates: build from spring 2027, go-live in the fourth quarter of 2027, then support for up to four years Quality bar: WCAG 2.2 level AA, security headers, only reviewed and actively maintained modules Client rule: no AI coding assistants in the delivery and no client data in any AI tool Your role As front-end developer you rebuild an existing design one to one in Drupal, as components that editors can combine freely. Rebuild the existing design as a Drupal theme: 12-column grid, responsive and mobile first. The current site is built on Bootstrap 4.6 Build more than 20 page elements as Canvas components, for example accordion, image slider, timeline, teasers, cards and feeds Build the templates for all page types: home, landing, detail, news, people, profiles, publications and search results Meet WCAG 2.2 level AA: keyboard operation, contrast, semantic HTML, ARIA roles and screen reader support Structure the theme so that the client can extend it and reuse it for further sites, and so that administrators adjust colours and spacing without code Test on the current versions of Firefox, Safari, Chrome and Edge, on desktop, iOS and Android What you bring At least 5 years of Drupal theming with Twig, with Drupal 10 or 11 Component-based work in Drupal: single-directory components, Canvas (Experience Builder), Layout Builder or Paragraphs Strong HTML, CSS or Sass, and JavaScript without heavy frameworks Accessibility work against WCAG 2.1 or 2.2 level AA that you can show An eye for detail: the rebuild has to match the existing design Fluent English, spoken and written Nice to have Bootstrap Design tokens and style guides An accessibility certification, for example IAAP German Contract and start Load: full-time during the build, about April to September 2027 Contract: freelance contract with B-works GmbH. A fixed-term contract for the project period is possible Start: the engagement starts only if B-works is awarded the contract. We expect the decision in the first quarter of 2027 and select the team now, so that work can start right after the award. There is no paid work before the award Rate: EUR 50 to 60 per hour, depending on experience Location: remote, based in the EU preferred. For this client, work from outside the EU needs the client's consent case by case Language: fluent English is required, it is the working language. German is a plus How to apply Apply through JOIN with: Your CV or profile, and your Drupal.org or GitHub profile Two or three relevant projects with links and your role, ideally one with a documented accessibility test Your hourly rate, your availability from March 2027 and the country you work from Process: a short intro call, a technical interview, then a written agreement that takes effect with the award. Find Jobs in Germany on Arbeitnow",
+      "postedAt": "2026-12-16T10:00:55.000Z",
+      "remote": true,
+      "eligibilityTier": "verify",
+      "eligibilityReason": "Confirm hires in Pakistan/Asia",
+      "matchScore": 68,
+      "matchReason": "Title is frontend-adjacent · Skills: javascript, html, css, canvas · Signals: spa, accessibility, remote · Seniority: senior",
+      "matchedBy": "profile-matcher-v1"
+    },
+    {
+      "id": "6293501004",
+      "source": "greenhouse",
+      "title": "Solutions Architect Lead, Japan",
+      "company": "Vercel",
+      "url": "https://job-boards.greenhouse.io/vercel/jobs/6293501004",
+      "location": "Remote - Japan",
+      "salary": "",
+      "tags": [
+        "Solution Architects",
+        "Remote - Japan",
+        "greenhouse"
+      ],
+      "description": "<div class=\"content-intro\"><h2>About Vercel:</h2> <p><span data-sheets-root=\"1\">Vercel is the agentic infrastructure company, freeing people and agents to ship what's next. For more than a decade we've helped builders move from idea to production with speed, security, and exceptional developer experience.</span></p> <p><span data-sheets-root=\"1\">Now we're scaling our products for both agents and people to ship and run software, built in the open and trusted by OpenAI, PayPal, Ramp, Supreme, and millions of developers worldwide.</span></p></div><h2>About the Role:</h2> <p>As the Founding Solutions Architecture Lead in Japan, you'll build and lead the technical sales team behind Vercel's first enterprise customers in the market. These teams ship on Vercel's core platform, Next.js, and our AI stack, and the decisions made in their first architecture review often determine how far they scale with us. You'll hire and coach the first Solutions Architects in Japan, set the technical bar across the deal cycle, and step in yourself when it matters most: architecture reviews, migration plans, and high-stakes presentations. You'll turn patterns from Japanese customers into repeatable plays and carry what they tell you back to engineering so it shows up in the product.</p> <p>This role is based in Tokyo, Japan.</p> <h2>What You Will Do:</h2> <ul> <li>Hire, develop, and coach the Japan Solutions Architecture team across the pre-sales and post-sales cycle</li> <li>Provide hands-on support on key accounts: discovery, proofs of concept, architecture reviews, and migration plans</li> <li>Develop repeatable plays and Japanese-language demos from the trends you see across enterprise deals</li> <li>Partner with the Japan Sales Lead and Vercel's Field Engineering leadership to win new business and expand accounts</li> <li>Own Japan Field Engineering planning, staffing, and recruiting, and feed customer requirements back to Product and Engineering</li> </ul> <h2>About You:</h2> <ul> <li>10+ years in Solutions Architecture, Sales Engineering, or technical pre-sales, with 5+ years in a leadership role</li> <li>Native or business-level Japanese, and working proficiency in English (fluency not required)</li> <li>Hands-on depth in modern web technologies and developer workflows: JavaScript, React, Next.js, Node.js, APIs, cloud infrastructure, and CI/CD</li> <li>Led technical evaluations with VPs of Engineering, CTOs, or CISOs at large enterprises</li> <li>Worked across Sales, Product, and Engineering to drive customer success</li> </ul> <h2>Bonus If You:</h2> <ul> <li>Built or led a pre-sales or solutions engineering team in Japan at a developer tool or cloud infrastructure company</li> <li>Built hands-on with Vercel, Next.js, or similar frontend frameworks</li> <li>Bring expertise in edge computing or web performance optimization</li> </ul> <h2>Compensation &amp; Benefits:</h2> <ul> <li data-stringify-indent=\"0\" data-stringify-border=\"0\">Competitive compensation package, including equity.</li> <li data-stringify-indent=\"0\" data-stringify-border=\"0\">Inclusive Healthcare Package.</li> <li data-stringify-indent=\"0\" data-stringify-border=\"0\">Learn and Grow - we provide mentorship and send you to events that help you build your network and skills.</li> <li data-stringify-indent=\"0\" data-stringify-border=\"0\">Flexible Time Off.</li> <li data-stringify-indent=\"0\" data-stringify-border=\"0\">We will provide you the gear you need to do your role, and a WFH budget for you to outfit your space as needed.</li> </ul> <p><span data-sheets-root=\"1\">The on-target earnings (OTE) range for this role is ¥30,117,000-36,810,000. Actual salary will be based on job-related skills, experience, and location. Compensation outside of Tokyo may be adjusted based on employee location. The total compensation package may include benefits, equity-based compensation, and eligibility for a company bonus or variable pay program depending on the role. Your recruiter can share more details d",
+      "postedAt": "2026-12-15T22:06:25-05:00",
+      "ats": "greenhouse",
+      "companySlug": "vercel",
+      "eligibilityTier": "verify",
+      "eligibilityReason": "Confirm hires in Pakistan/Asia",
+      "matchScore": 58,
+      "matchReason": "Title is frontend-adjacent · Skills: react, node.js, javascript · Signals: node.js, next.js, spa, performance · Seniority: lead",
+      "matchedBy": "profile-matcher-v1"
+    }
+  ]
 }

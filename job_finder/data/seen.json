@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T19:54:23.073Z",
+  "updatedAt": "2026-12-16T11:58:15.441Z",
   "jobs": {
     "url:https://job-boards.greenhouse.io/canonical/jobs/5211861": {
       "firstSeen": "2026-11-17",
@@ -1044,6 +1044,42 @@
       "title": "Experienced/Senior Fullstack Engineer - Squad Scribe",
       "company": "Doctrine",
       "url": "https://www.arbeitnow.fr/jobs/companies/doctrine/experienced-senior-fullstack-engineer-squad-scribe-paris-332842"
+    },
+    "url:https://www.arbeitnow.com/jobs/companies/b-works/freelance-senior-drupal-front-end-developer-remote-berlin-110898": {
+      "firstSeen": "2026-12-16",
+      "title": "Freelance Senior Drupal Front-end Developer (m/f/d), remote",
+      "company": "B-works",
+      "url": "https://www.arbeitnow.com/jobs/companies/b-works/freelance-senior-drupal-front-end-developer-remote-berlin-110898"
+    },
+    "sid:arbeitnow::freelance-senior-drupal-front-end-developer-remote-berlin-110898": {
+      "firstSeen": "2026-12-16",
+      "title": "Freelance Senior Drupal Front-end Developer (m/f/d), remote",
+      "company": "B-works",
+      "url": "https://www.arbeitnow.com/jobs/companies/b-works/freelance-senior-drupal-front-end-developer-remote-berlin-110898"
+    },
+    "tc:freelance senior drupal front-end developer (m/f/d), remote|b-works": {
+      "firstSeen": "2026-12-16",
+      "title": "Freelance Senior Drupal Front-end Developer (m/f/d), remote",
+      "company": "B-works",
+      "url": "https://www.arbeitnow.com/jobs/companies/b-works/freelance-senior-drupal-front-end-developer-remote-berlin-110898"
+    },
+    "url:https://job-boards.greenhouse.io/vercel/jobs/6293501004": {
+      "firstSeen": "2026-12-16",
+      "title": "Solutions Architect Lead, Japan",
+      "company": "Vercel",
+      "url": "https://job-boards.greenhouse.io/vercel/jobs/6293501004"
+    },
+    "sid:greenhouse::6293501004": {
+      "firstSeen": "2026-12-16",
+      "title": "Solutions Architect Lead, Japan",
+      "company": "Vercel",
+      "url": "https://job-boards.greenhouse.io/vercel/jobs/6293501004"
+    },
+    "tc:solutions architect lead, japan|vercel": {
+      "firstSeen": "2026-12-16",
+      "title": "Solutions Architect Lead, Japan",
+      "company": "Vercel",
+      "url": "https://job-boards.greenhouse.io/vercel/jobs/6293501004"
     }
   }
 }
