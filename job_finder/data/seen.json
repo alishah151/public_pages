@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T06:45:09.828Z",
+  "updatedAt": "2026-12-18T06:00:08.325Z",
   "jobs": {
     "url:https://job-boards.greenhouse.io/canonical/jobs/5211861": {
       "firstSeen": "2026-11-17",
@@ -1080,6 +1080,24 @@
       "title": "Solutions Architect Lead, Japan",
       "company": "Vercel",
       "url": "https://job-boards.greenhouse.io/vercel/jobs/6293501004"
+    },
+    "url:https://remoteok.com/remote-jobs/remote-senior-software-engineer-ui-ux-finstrat-management-1139082": {
+      "firstSeen": "2026-12-18",
+      "title": "Senior Software Engineer (UI/UX)",
+      "company": "FinStrat Management",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ui-ux-finstrat-management-1139082"
+    },
+    "sid:remoteok::1139082": {
+      "firstSeen": "2026-12-18",
+      "title": "Senior Software Engineer (UI/UX)",
+      "company": "FinStrat Management",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ui-ux-finstrat-management-1139082"
+    },
+    "tc:senior software engineer (ui/ux)|finstrat management": {
+      "firstSeen": "2026-12-18",
+      "title": "Senior Software Engineer (UI/UX)",
+      "company": "FinStrat Management",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ui-ux-finstrat-management-1139082"
     }
   }
 }
