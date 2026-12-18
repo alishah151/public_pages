@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T06:00:08.325Z",
+  "updatedAt": "2026-12-18T06:19:16.338Z",
   "jobs": {
     "url:https://job-boards.greenhouse.io/canonical/jobs/5211861": {
       "firstSeen": "2026-11-17",
@@ -1098,6 +1098,12 @@
       "title": "Senior Software Engineer (UI/UX)",
       "company": "FinStrat Management",
       "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ui-ux-finstrat-management-1139082"
+    },
+    "sid:wwr::https://weworkremotely.com/remote-jobs/ritual-frontend-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs": {
+      "firstSeen": "2026-12-18",
+      "title": "Frontend Engineer",
+      "company": "Ritual",
+      "url": "https://weworkremotely.com/remote-jobs/ritual-frontend-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
     }
   }
 }

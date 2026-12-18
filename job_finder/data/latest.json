@@ -1,15 +1,15 @@
 {
   "date": "2026-12-18",
-  "generatedAt": "2026-12-18T06:00:08.311Z",
+  "generatedAt": "2026-12-18T06:19:16.265Z",
   "meta": {
     "fetchedCount": 1111,
     "freshCount": 1090,
     "alreadyProcessedCount": 21,
     "eligibleCount": 204,
     "droppedCount": 886,
-    "confirmedCount": 1,
+    "confirmedCount": 2,
     "verifyCount": 0,
-    "matchedCount": 1,
+    "matchedCount": 2,
     "applyDocsCount": 1,
     "matcherNote": "local",
     "refineNote": "Cursor refine failed; local matcher only",
@@ -53,6 +53,27 @@
       "cvPdf": "assets/apply/remoteok-finstrat-management-senior-software-engineer-ui-ux--cv.pdf",
       "coverLetterPdf": "assets/apply/remoteok-finstrat-management-senior-software-engineer-ui-ux--cover.pdf",
       "applyDocSlug": "remoteok-finstrat-management-senior-software-engineer-ui-ux-"
+    },
+    {
+      "id": "https://weworkremotely.com/remote-jobs/ritual-frontend-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+      "source": "wwr",
+      "title": "Frontend Engineer",
+      "company": "Ritual",
+      "url": "https://weworkremotely.com/remote-jobs/ritual-frontend-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "location": "Anywhere in the World",
+      "salary": "",
+      "tags": [
+        "Full-Stack Programming",
+        "Full-Time",
+        "weworkremotely"
+      ],
+      "description": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/7560/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" /> <p> <strong>Headquarters:</strong> Remote </p> <div class=\"content-intro\"><h3>About Ritual&nbsp;</h3> <p>Ritual is building a sovereign, execution layer for AI, with our private testnet already live and running. The Ritual chain is the first blockchain custom-built to support AI-native operations, designed from the ground up to enable a new class of applications at the intersection of crypto and AI. Our first product, Infernet, is pioneering new ground as the first solution to enable developers to access AI models both on-chain via smart contracts and off-chain, demonstrating our commitment to bridging these transformative technologies.</p></div><h4>About the role</h4> <p>As a Frontend Engineer at Ritual, you'll build sophisticated interfaces that enable developers to interact with our AI and blockchain infrastructure, as well as rapidly build prototypes built on top of Ritual Chain. You'll create intuitive dashboards and monitoring tools that make complex distributed systems accessible and manageable, from tracking cross-chain transactions to monitoring AI compute nodes, and much more.</p> <ul> <li>Design and implement transaction monitoring interfaces that visualize the complete lifecycle across Ritual's infrastructure, including broker status, node operations, and cross-chain interactions</li> <li>Build and maintain dashboard interfaces for things like node deployment, monitoring, and management across cloud providers</li> <li>Develop web applications that enable users to provision and manage customized node infrastructure through intuitive interfaces</li> <li>Create responsive dashboards for real-time monitoring of distributed compute resources and container management</li> <li>Design and implement DeFi-style interfaces for protocol interactions, similar to DEX and vault management experiences</li> <li>Work closely with product, design, and backend teams to create seamless user experiences</li> <li>Participate in code reviews and provide constructive feedback to team members</li> <li>Writing efficient, high-quality code that maintains our high standards for user experience</li> </ul> <h4>About you</h4> <ul> <li>Robust fundamental understanding of HTML/CSS, TypeScript, and React</li> <li>Strong experience productionizing user interfaces for decentralized applications that interact directly with various EVM-based blockchains</li> <li>Strong experience with popular Web3 wallet integration libraries (wagmi, ethers, etc.) and blockchain interaction patterns</li> <li>Proven full-stack experience, with the ability to diagnose and resolve end-to-end issues independently from frontend to backend, including familiarity with API design and server-side architectures</li> <li>Proficiency with Linux and command-line environments for development and debugging</li> <li>Experience building responsive monitoring dashboards and data visualization interfaces</li> <li>Expertise in state management patterns and real-time data handling</li> <li>Strong understanding of cross-chain transaction flows and blockchain infrastructure</li> <li>Experience with modern frontend build tools and deployment pipelines</li> <li>Ability to act quickly under high pressure scenarios and context switch at a high frequency</li> <li>A high level of end-to-end ownership and self-direction, with excellent communication skills</li> <li>Hungry, high-energy and ability to work within and meet deadlines in a fast-paced environment</li> </ul> <h4>Nice to have</h4> <ul> <li>Proven track record developing multi-platform applications (web, desktop, mobile)</li> <li>Experience building interfaces for distributed systems or node management</li> <li>Background with AI/ML infrastructure monitoring and management</li> <li>Familiarity with container orchestration and cloud provider interfaces</li> <li>Experience with Electron or similar desktop applicati",
+      "postedAt": "Sat, 21 Nov 2026 06:02:45 +0000",
+      "eligibilityTier": "confirmed",
+      "eligibilityReason": "Worldwide / Asia-friendly remote",
+      "matchScore": 68,
+      "matchReason": "Frontend-owned dashboards and developer interfaces on a remote team. Not labeled senior, leans toward AI and blockchain infrastructure, and the excerpt doesn't confirm React, TypeScript or Asia eligibility.",
+      "matchedBy": "claude+local"
     }
   ]
 }
