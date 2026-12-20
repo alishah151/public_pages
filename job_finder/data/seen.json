@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T05:48:39.713Z",
+  "updatedAt": "2026-12-20T05:46:14.653Z",
   "jobs": {
     "url:https://job-boards.greenhouse.io/canonical/jobs/5211861": {
       "firstSeen": "2026-11-17",
@@ -1104,6 +1104,24 @@
       "title": "Frontend Engineer",
       "company": "Ritual",
       "url": "https://weworkremotely.com/remote-jobs/ritual-frontend-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
+    },
+    "url:https://www.arbeitnow.fr/jobs/companies/lemlist/staff-engineer-fullstack-js-ts-paris-259614": {
+      "firstSeen": "2026-12-20",
+      "title": "Staff Engineer - Fullstack JS/TS",
+      "company": "Lemlist",
+      "url": "https://www.arbeitnow.fr/jobs/companies/lemlist/staff-engineer-fullstack-js-ts-paris-259614"
+    },
+    "sid:arbeitnow::staff-engineer-fullstack-js-ts-paris-259614": {
+      "firstSeen": "2026-12-20",
+      "title": "Staff Engineer - Fullstack JS/TS",
+      "company": "Lemlist",
+      "url": "https://www.arbeitnow.fr/jobs/companies/lemlist/staff-engineer-fullstack-js-ts-paris-259614"
+    },
+    "tc:staff engineer - fullstack js/ts|lemlist": {
+      "firstSeen": "2026-12-20",
+      "title": "Staff Engineer - Fullstack JS/TS",
+      "company": "Lemlist",
+      "url": "https://www.arbeitnow.fr/jobs/companies/lemlist/staff-engineer-fullstack-js-ts-paris-259614"
     }
   }
 }
