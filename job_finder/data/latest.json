@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-20",
-  "generatedAt": "2026-12-20T05:46:14.636Z",
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T06:36:12.305Z",
   "meta": {
     "fetchedCount": 1072,
-    "freshCount": 1052,
-    "alreadyProcessedCount": 20,
-    "eligibleCount": 194,
-    "droppedCount": 858,
+    "freshCount": 1053,
+    "alreadyProcessedCount": 19,
+    "eligibleCount": 190,
+    "droppedCount": 863,
     "confirmedCount": 0,
     "verifyCount": 1,
     "matchedCount": 1,
@@ -33,23 +33,24 @@
   },
   "jobs": [
     {
-      "id": "staff-engineer-fullstack-js-ts-paris-259614",
+      "id": "engineering-lead-ts-react-nextjs-ai-100-remote-berlin-105216",
       "source": "arbeitnow",
-      "title": "Staff Engineer - Fullstack JS/TS",
-      "company": "Lemlist",
-      "url": "https://www.arbeitnow.fr/jobs/companies/lemlist/staff-engineer-fullstack-js-ts-paris-259614",
-      "location": "Paris",
+      "title": "Engineering Lead (m/w/d) TS, React, Next.js & AI 100% Remote",
+      "company": "notara GmbH",
+      "url": "https://www.arbeitnow.com/jobs/companies/notara-gmbh/engineering-lead-ts-react-nextjs-ai-100-remote-berlin-105216",
+      "location": "Berlin",
       "salary": "",
       "tags": [
-        "Tech"
+        "Remote",
+        "Software Development"
       ],
-      "description": "About lemlist lemlist is a global B2B SaaS business with one mission: help any business grow . We’re doing 60M+ ARR , while being: Bootstrapped & profitable 170 people, remote-friendly, agile Majority-owned by our founder Guillaume Moubeche , giving us freedom and independence We run two product lines: Sales Engagement with lemlist & Claap ($50M ARR, growing +60% YoY) Social selling with Taplio & Tweet Hunter ($4.5M ARR) Our ambition: become a world-class giant in Sales Tech. Our mantra: Keep growing. About the role We’re looking for a Staff Engineer to join our team. You’ll design, build, and ship features across frontend and backend, improve performance, and progressively take leadership on more transversal topics, mentor peers, and drive delivery. What you’ll do Build new features end-to-end (frontend + backend) by working hand-in-hand with a strong Product team Improve the codebase (refactoring, bug fixes, optimization) Collaborate with the rest of the team to solve technical issues Mentor fellow developers, share knowledge, and raise the bar Step up as Tech Lead on specific topics: drive quality, make technical choices, and align delivery Solve difficult problems that impact 10,000s of customers every day What success looks like Within 3 months You’re fully onboarded and comfortable in our stack You’ve shipped meaningful features in production You’ve contributed to improving our codebase You've brought knowledge to the team that made other people improve Within 12 months You’ve led delivery of multiple successful projects You’ve had direct impact on scalability & performance You’ve grown into your an internal reference on some technical topics and mentor others What’s in it for you Join a bootstrapped, profitable, fast-growing SaaS company Build products used by thousands of businesses worldwide See your impact quickly with a very short feedback loop Work with senior engineers who love to learn and share knowledge Remote-first culture (office in Paris if you prefer 🇫🇷) No endless meetings, high autonomy, big impact About you Must have 10+ years in Software Engineering 7+ years in JavaScript/TypeScript (frontend + backend) Solid skills in Node.js, React, MongoDB Proven track record building & maintaining web apps Always hungry to learn more Autonomous, fast learner, and collaborative Fluent in French & English, based in French timezone (+/- 2h) Nice to have B2B SaaS startup experience Self-taught hacker or side-project builder Passionate about experimenting & creating beyond work Package 75-90K€ base salary Profit sharing: when lemlist wins, you win too Full perks: Alan Blue (healthcare) 100% taken care of for you and your family, Swile meal vouchers, 100% of your Navigo card, MacBook Pro & remote setup budget Annual global team retreat in amazing locations 🌍 Recruitment process Interview with Lucas (TAM) Technical interview with Corentin (VP of Engineering) Technical interview with Mickael (CTO) Final chat with Charles (CEO) Find Jobs in France on Arbeitnow",
-      "postedAt": "2026-12-19T12:40:18.000Z",
-      "remote": false,
+      "description": "notara baut die digitale Arbeitsumgebung für das deutsche Notariat. Mandanten erfassen ihre Daten online selbst, Termine werden online gebucht, und unsere KI-Assistenz Tara unterstützt das Kanzleiteam bei Rückfragen, Entwürfen und der Vorbereitung von Vorgängen. Dazu kommen digitale Akten und die Urkundenerstellung - eingebunden in Word, Outlook und die bestehende Notarsoftware. Wir wachsen und bauen dafür ein Inhouse-Engineering-Team auf. Als Engineering Lead führst du unser Entwicklungsteam und schreibst gleichzeitig selbst Code. Du kommst in ein Team aus drei festen Engineers und Product, das in den nächsten Monaten wachsen wird. Kurze Wege, direkter Draht zur Geschäftsführung, technische Entscheidungen ohne Gremien. Aufgaben - Du führst unser Engineering-Team fachlich und disziplinarisch: 1:1s, Weiterentwicklung, klare Erwartungen, ehrliches Feedback. - Du bleibst hands-on. Ein erheblicher Teil deiner Zeit fließt weiter in Code, Reviews und Architekturarbeit mit React, Next.js, TypeScript, Node.js und PostgreSQL. - Du verantwortest die technische Architektur unserer Multi-Tenant-Plattform und machst sie fit für deutlich mehr angeschlossene Notariate - Performance, Datenmodell, Zuverlässigkeit. - Du baust das Team mit auf: Du schärfst Profile, führst technische Interviews und entscheidest mit, wer dazukommt. - Du machst KI zum Standard - im Produkt (unsere Assistenz Tara, Urkundengenerierung, Dokumentenanalyse, agentische Workflows) und im Entwicklungsprozess selbst. - Du sorgst für verlässliche Delivery: Planung, Qualitätsstandards, Deployments, Incident-Handling. - Du arbeitest eng mit Product, Design und Notaren zusammen und übersetzt zwischen notarieller Praxis und technischer Umsetzung. Qualifikation - Mehrjährige Erfahrung als Softwareentwickler:in und mindestens zwei Jahre Führungserfahrung - du hast ein Team von 3 bis 8 Engineers geführt und weiterentwickelt. - Du bist technisch voll handlungsfähig: React, Next.js, TypeScript, Node.js und PostgreSQL beherrschst du selbst, nicht nur auf Folien. Du willst diese Rolle ausdrücklich mit Code-Anteil. - Erfahrung damit, ein SaaS-Produkt durch eine echte Wachstumsphase zu bringen - Architektur, Datenmodell und Betrieb. - Du hast selbst eingestellt: Interviews geführt, Entscheidungen getroffen, Leute an Bord geholt und gehalten. - Echte Begeisterung für KI-Tooling (z. B. Claude, Codex) und agentische Workflows - du treibst deren Einsatz im Team aktiv voran. - Ausgeprägtes Produktverständnis und die Bereitschaft, dich in notarielle Abläufe wirklich einzuarbeiten. - Deutschkenntnisse auf C2-Niveau. Unser Produkt lebt von notarieller Fachterminologie - ohne sprachliche Präzision geht es hier nicht. Nice to have: Erfahrung in Legal Tech oder anderen regulierten Branchen, mit Multi-Tenant-Architekturen, mit der Ablösung externer Dienstleister oder mit verteilt arbeitenden Teams. Benefits - Attraktives Fixgehalt, das deiner Erfahrung als Lead entspricht. - Substanzielle VSOP-Beteiligung: Du profitierst direkt am Unternehmenserfolg. - Die erste Engineering-Führungsrolle im Unternehmen: Du entscheidest über Stackweiterentwicklung, Architektur und Teamaufbau - und wächst mit der Organisation in die nächste Ebene hinein. - Führung mit Code-Anteil. - 100 % Remote innerhalb Deutschlands, plus Workation-Phasen (z. B. zwei Wochen Spanien). - Vertrauensarbeitszeit und 30 Urlaubstage. - Modernste KI-Tools als fester Bestandteil des Workflows - nicht als Pilotprojekt, sondern als Standard. - Ein Produkt mit spürbarem Nutzen im Kanzleialltag: weniger manuelle Datenerfassung, weniger Abstimmung per Telefon und E-Mail. Klingt nach dir? Dann bewirb dich - ein CV oder dein GitHub/LinkedIn-Profil reichen völlig, ein Anschreiben brauchen wir nicht. So läuft es ab: 1. Kennenlernen: 20-30 Minuten Video-Call mit unserem CTO - über dich, das Produkt und deinen Blick darauf. 2. Deep Dive: Architektur- und Leadership-Session anhand unserer konkreten Ausgangslage - wie würdest du die ersten sechs Monate a",
+      "postedAt": "2026-12-21T03:17:20.000Z",
+      "remote": true,
       "eligibilityTier": "verify",
       "eligibilityReason": "Confirm hires in Pakistan/Asia",
-      "matchScore": 55,
-      "matchReason": "Staff-level JS/TS fullstack role fits seniority and skills (TypeScript, Node.js, React likely), but it is fullstack rather than frontend-focused. The Paris listing and 'remote-friendly' wording don't confirm worldwide or Asia-open remote, so location eligibility from Pakistan is uncertain.",
+      "matchScore": 58,
+      "matchReason": "Strong stack fit (React, Next.js, TypeScript, Node.js) at a lead level, but it is a people-management role with disciplinary responsibility, not a pure frontend/UI IC role. The company is Berlin-based and serves the German notary market. The listing is in German and the remote scope is unclear, so Pakistan eligibility and timezone overlap are doubtful.",
       "matchedBy": "claude+local"
     }
   ]
