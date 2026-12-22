@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T07:09:13.462Z",
+  "meta": {
+    "fetchedCount": 1067,
+    "freshCount": 1049,
+    "alreadyProcessedCount": 18,
+    "eligibleCount": 181,
+    "droppedCount": 868,
+    "confirmedCount": 0,
+    "verifyCount": 0,
+    "matchedCount": 0,
+    "applyDocsCount": 0,
+    "matcherNote": "claude",
+    "refineNote": "Refined with Claude Code",
+    "filterNote": "Two-tier Pakistan remote filter + curated ATS + skip already-processed",
+    "errors": [
+      {
+        "source": "ats:ashby:cursor",
+        "error": "https://api.ashbyhq.com/posting-api/job-board/cursor → HTTP 404"
+      }
+    ],
+    "sources": [
+      "remotive",
+      "remoteok",
+      "arbeitnow",
+      "himalayas",
+      "jobicy",
+      "ats",
+      "wwr",
+      "muse"
+    ]
+  },
+  "jobs": []
+}
