@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T06:53:45.820Z",
+  "updatedAt": "2026-12-25T07:11:36.384Z",
   "jobs": {
     "url:https://job-boards.greenhouse.io/canonical/jobs/5211861": {
       "firstSeen": "2026-11-17",
@@ -1140,6 +1140,42 @@
       "title": "Engineering Lead (m/w/d) TS, React, Next.js & AI 100% Remote",
       "company": "notara GmbH",
       "url": "https://www.arbeitnow.com/jobs/companies/notara-gmbh/engineering-lead-ts-react-nextjs-ai-100-remote-berlin-105216"
+    },
+    "url:https://weworkremotely.com/remote-jobs/gitlab-fullstack-engineer-typescript-ai-engineering-duo-client-sdk": {
+      "firstSeen": "2026-12-25",
+      "title": "Fullstack Engineer (Typescript), AI Engineering: Duo Client SDK",
+      "company": "GitLab",
+      "url": "https://weworkremotely.com/remote-jobs/gitlab-fullstack-engineer-typescript-ai-engineering-duo-client-sdk?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs"
+    },
+    "sid:wwr::https://weworkremotely.com/remote-jobs/gitlab-fullstack-engineer-typescript-ai-engineering-duo-client-sdk?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs": {
+      "firstSeen": "2026-12-25",
+      "title": "Fullstack Engineer (Typescript), AI Engineering: Duo Client SDK",
+      "company": "GitLab",
+      "url": "https://weworkremotely.com/remote-jobs/gitlab-fullstack-engineer-typescript-ai-engineering-duo-client-sdk?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs"
+    },
+    "tc:fullstack engineer (typescript), ai engineering: duo client sdk|gitlab": {
+      "firstSeen": "2026-12-25",
+      "title": "Fullstack Engineer (Typescript), AI Engineering: Duo Client SDK",
+      "company": "GitLab",
+      "url": "https://weworkremotely.com/remote-jobs/gitlab-fullstack-engineer-typescript-ai-engineering-duo-client-sdk?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs"
+    },
+    "url:https://www.arbeitnow.fr/jobs/companies/lemlist/senior-fullstack-typescript-developer-product-engineer-paris-337948": {
+      "firstSeen": "2026-12-25",
+      "title": "Senior Fullstack TypeScript Developer (Product Engineer)",
+      "company": "Lemlist",
+      "url": "https://www.arbeitnow.fr/jobs/companies/lemlist/senior-fullstack-typescript-developer-product-engineer-paris-337948"
+    },
+    "sid:arbeitnow::senior-fullstack-typescript-developer-product-engineer-paris-337948": {
+      "firstSeen": "2026-12-25",
+      "title": "Senior Fullstack TypeScript Developer (Product Engineer)",
+      "company": "Lemlist",
+      "url": "https://www.arbeitnow.fr/jobs/companies/lemlist/senior-fullstack-typescript-developer-product-engineer-paris-337948"
+    },
+    "tc:senior fullstack typescript developer (product engineer)|lemlist": {
+      "firstSeen": "2026-12-25",
+      "title": "Senior Fullstack TypeScript Developer (Product Engineer)",
+      "company": "Lemlist",
+      "url": "https://www.arbeitnow.fr/jobs/companies/lemlist/senior-fullstack-typescript-developer-product-engineer-paris-337948"
     }
   }
 }
