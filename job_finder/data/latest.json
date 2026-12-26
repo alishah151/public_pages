@@ -1,152 +1,20 @@
 {
-  "date": "2026-12-25",
-  "generatedAt": "2026-12-25T07:11:36.374Z",
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T06:51:38.162Z",
   "meta": {
-    "fetchedCount": 421,
-    "freshCount": 415,
-    "alreadyProcessedCount": 6,
-    "eligibleCount": 88,
-    "droppedCount": 327,
-    "confirmedCount": 1,
-    "verifyCount": 1,
-    "matchedCount": 2,
+    "fetchedCount": 1010,
+    "freshCount": 997,
+    "alreadyProcessedCount": 13,
+    "eligibleCount": 172,
+    "droppedCount": 825,
+    "confirmedCount": 0,
+    "verifyCount": 0,
+    "matchedCount": 0,
     "applyDocsCount": 0,
-    "matcherNote": "claude",
-    "refineNote": "Refined with Claude Code",
+    "matcherNote": "local",
+    "refineNote": "No jobs to refine",
     "filterNote": "Two-tier Pakistan remote filter + curated ATS + skip already-processed",
     "errors": [
-      {
-        "source": "ats:greenhouse:gitlab",
-        "error": "https://boards-api.greenhouse.io/v1/boards/gitlab/jobs?content=true → HTTP 429"
-      },
-      {
-        "source": "ats:greenhouse:elastic",
-        "error": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true → HTTP 429"
-      },
-      {
-        "source": "ats:greenhouse:datadog",
-        "error": "https://boards-api.greenhouse.io/v1/boards/datadog/jobs?content=true → HTTP 429"
-      },
-      {
-        "source": "ats:greenhouse:cloudflare",
-        "error": "https://boards-api.greenhouse.io/v1/boards/cloudflare/jobs?content=true → HTTP 429"
-      },
-      {
-        "source": "ats:greenhouse:stripe",
-        "error": "https://boards-api.greenhouse.io/v1/boards/stripe/jobs?content=true → HTTP 429"
-      },
-      {
-        "source": "ats:greenhouse:figma",
-        "error": "https://boards-api.greenhouse.io/v1/boards/figma/jobs?content=true → HTTP 429"
-      },
-      {
-        "source": "ats:greenhouse:vercel",
-        "error": "https://boards-api.greenhouse.io/v1/boards/vercel/jobs?content=true → HTTP 429"
-      },
-      {
-        "source": "ats:greenhouse:calendly",
-        "error": "https://boards-api.greenhouse.io/v1/boards/calendly/jobs?content=true → HTTP 429"
-      },
-      {
-        "source": "ats:greenhouse:webflow",
-        "error": "https://boards-api.greenhouse.io/v1/boards/webflow/jobs?content=true → HTTP 429"
-      },
-      {
-        "source": "ats:greenhouse:airtable",
-        "error": "https://boards-api.greenhouse.io/v1/boards/airtable/jobs?content=true → HTTP 429"
-      },
-      {
-        "source": "ats:greenhouse:asana",
-        "error": "https://boards-api.greenhouse.io/v1/boards/asana/jobs?content=true → HTTP 429"
-      },
-      {
-        "source": "ats:greenhouse:dropbox",
-        "error": "https://boards-api.greenhouse.io/v1/boards/dropbox/jobs?content=true → HTTP 429"
-      },
-      {
-        "source": "ats:greenhouse:twilio",
-        "error": "https://boards-api.greenhouse.io/v1/boards/twilio/jobs?content=true → HTTP 429"
-      },
-      {
-        "source": "ats:greenhouse:mozilla",
-        "error": "https://boards-api.greenhouse.io/v1/boards/mozilla/jobs?content=true → HTTP 429"
-      },
-      {
-        "source": "ats:greenhouse:canonical",
-        "error": "https://boards-api.greenhouse.io/v1/boards/canonical/jobs?content=true → HTTP 429"
-      },
-      {
-        "source": "ats:greenhouse:okta",
-        "error": "https://boards-api.greenhouse.io/v1/boards/okta/jobs?content=true → HTTP 429"
-      },
-      {
-        "source": "ats:greenhouse:duolingo",
-        "error": "https://boards-api.greenhouse.io/v1/boards/duolingo/jobs?content=true → HTTP 429"
-      },
-      {
-        "source": "ats:greenhouse:khanacademy",
-        "error": "https://boards-api.greenhouse.io/v1/boards/khanacademy/jobs?content=true → HTTP 429"
-      },
-      {
-        "source": "ats:greenhouse:algolia",
-        "error": "https://boards-api.greenhouse.io/v1/boards/algolia/jobs?content=true → HTTP 429"
-      },
-      {
-        "source": "ats:greenhouse:bitwarden",
-        "error": "https://boards-api.greenhouse.io/v1/boards/bitwarden/jobs?content=true → HTTP 429"
-      },
-      {
-        "source": "ats:greenhouse:brave",
-        "error": "https://boards-api.greenhouse.io/v1/boards/brave/jobs?content=true → HTTP 429"
-      },
-      {
-        "source": "ats:greenhouse:circleci",
-        "error": "https://boards-api.greenhouse.io/v1/boards/circleci/jobs?content=true → HTTP 429"
-      },
-      {
-        "source": "ats:greenhouse:cockroachlabs",
-        "error": "https://boards-api.greenhouse.io/v1/boards/cockroachlabs/jobs?content=true → HTTP 429"
-      },
-      {
-        "source": "ats:greenhouse:contentful",
-        "error": "https://boards-api.greenhouse.io/v1/boards/contentful/jobs?content=true → HTTP 429"
-      },
-      {
-        "source": "ats:greenhouse:fastly",
-        "error": "https://boards-api.greenhouse.io/v1/boards/fastly/jobs?content=true → HTTP 429"
-      },
-      {
-        "source": "ats:greenhouse:jetbrains",
-        "error": "https://boards-api.greenhouse.io/v1/boards/jetbrains/jobs?content=true → HTTP 429"
-      },
-      {
-        "source": "ats:greenhouse:launchdarkly",
-        "error": "https://boards-api.greenhouse.io/v1/boards/launchdarkly/jobs?content=true → HTTP 429"
-      },
-      {
-        "source": "ats:greenhouse:mongodb",
-        "error": "https://boards-api.greenhouse.io/v1/boards/mongodb/jobs?content=true → HTTP 429"
-      },
-      {
-        "source": "ats:greenhouse:newrelic",
-        "error": "https://boards-api.greenhouse.io/v1/boards/newrelic/jobs?content=true → HTTP 429"
-      },
-      {
-        "source": "ats:greenhouse:pagerduty",
-        "error": "https://boards-api.greenhouse.io/v1/boards/pagerduty/jobs?content=true → HTTP 429"
-      },
-      {
-        "source": "ats:greenhouse:planetscale",
-        "error": "https://boards-api.greenhouse.io/v1/boards/planetscale/jobs?content=true → HTTP 429"
-      },
-      {
-        "source": "ats:greenhouse:reddit",
-        "error": "https://boards-api.greenhouse.io/v1/boards/reddit/jobs?content=true → HTTP 429"
-      },
-      {
-        "source": "ats:greenhouse:squarespace",
-        "error": "https://boards-api.greenhouse.io/v1/boards/squarespace/jobs?content=true → HTTP 429"
-      },
       {
         "source": "ats:ashby:cursor",
         "error": "https://api.ashbyhq.com/posting-api/job-board/cursor → HTTP 404"
@@ -163,47 +31,5 @@
       "muse"
     ]
   },
-  "jobs": [
-    {
-      "id": "https://weworkremotely.com/remote-jobs/gitlab-fullstack-engineer-typescript-ai-engineering-duo-client-sdk?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
-      "source": "wwr",
-      "title": "Fullstack Engineer (Typescript), AI Engineering: Duo Client SDK",
-      "company": "GitLab",
-      "url": "https://weworkremotely.com/remote-jobs/gitlab-fullstack-engineer-typescript-ai-engineering-duo-client-sdk?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
-      "location": "Anywhere in the World, 🇨🇦 Canada",
-      "salary": "",
-      "tags": [
-        "Full-Stack Programming",
-        "Full-Time",
-        "weworkremotely"
-      ],
-      "description": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/7068/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" /> <p> <strong>Headquarters:</strong> Remote, Canada </p> <div class=\"content-intro\"><p>GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.</p> <p>The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values&nbsp;and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. <a href=\"https://www.youtube.com/watch?v=OuZIb5zszQI\">Co-create the future with us</a> as we build technology that transforms how the world develops software.</p> <p>*<em>Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab.</em></p></div><h3><strong>An overview of this role</strong></h3> <p>As a Fullstack Engineer on the Duo Client SDK team at GitLab, you'll build the shared foundation for every GitLab Duo client. Today, the logic that powers Duo in editors lives inside the GitLab Language Server. We're extracting it into a true software development kit (SDK): a set of well-versioned TypeScript packages that editor extensions, our web-based Duo Chat on GitLab.com, and eventually external applications can use.</p> <p>You'll work in TypeScript across frontend and backend systems. You'll design the SDK's Node.js core and public application programming interface (API), and work in the clients that use it. The work rewards care about interfaces, versioning, and backward compatibility as much as features because other engineers will depend on what you build.</p> <p>You'll have senior and staff engineers alongside you to help with design. You'll own the implementation of scoped packages and ship improvements with minimal guidance while collaborating with the team on larger architectural changes.</p> <p>Some examples of our projects:</p> <ul> <li>The Duo Client SDK, extracting versioned, publishable packages from the GitLab Language Server</li> <li>The GitLab Language Server, rebuilt on top of the SDK as our polyglot surface</li> <li>Duo Chat on the web, as one of the SDK's first consumers</li> </ul> <h3><strong>What you'll do</strong></h3> <ul> <li>Develop secure, well-tested, and performant TypeScript features that solve technical problems of moderate scope and complexity.</li> <li>Ship small features and improvements with minimal guidance, writing tests with every merge request and contributing to code reviews and design discussions.</li> <li>Extract and publish TypeScript packages from the GitLab Language Server, migrating consumers incrementally so no parallel implementation is left to drift.</li> <li>Design durable public APIs with clear interfaces, semantic versioning, changelogs, and deprecation paths for external consumers.</li> <li>Build isomorphic core packages that isolate platform-specific behavior in adapters at the edges.</li> <li>Build and improve SDK client surfaces, including Vue 3 components in Duo Chat on the web, in collaboration with product, design, and engineering teams.</li> <li>Strengthen credential handlin",
-      "postedAt": "Fri, 11 Dec 2026 18:34:43 +0000",
-      "eligibilityTier": "confirmed",
-      "eligibilityReason": "Region list includes Asia/APAC/worldwide",
-      "matchScore": 74,
-      "matchReason": "Strong TypeScript and Node.js fit at a remote-first company; client SDK work may suit Electron experience. Fullstack rather than UI-focused, seniority isn't stated in the title, and the truncated listing doesn't confirm Pakistan eligibility.",
-      "matchedBy": "claude+local"
-    },
-    {
-      "id": "senior-fullstack-typescript-developer-product-engineer-paris-337948",
-      "source": "arbeitnow",
-      "title": "Senior Fullstack TypeScript Developer (Product Engineer)",
-      "company": "Lemlist",
-      "url": "https://www.arbeitnow.fr/jobs/companies/lemlist/senior-fullstack-typescript-developer-product-engineer-paris-337948",
-      "location": "Paris",
-      "salary": "",
-      "tags": [
-        "Tech"
-      ],
-      "description": "🚀 About lemlist lemlist is a global B2B SaaS business with the mission to help any business grow. We are doing over $54M in ARR while being: Bootstrapped Profitable A small, agile team of 170 highly talented people, remote-friendly Majority owned by an entrepreneur, Guillaume Moubeche, Founder & Chairman — which gives us maximum freedom We operate 2 business lines: Sales Engagement with our flagship products lemlist & Claap, generating $58M ARR and growing over 50% year over year Personal Branding with Taplio & Tweet Hunter, generating $4M ARR lemlist is a highly ambitious company that aims to become a world-class giant in the Sales Tech space. Our mantra: Keep growing – and we live by it every day. Job Description We're looking for a Senior Fullstack TypeScript Developer to join our team. You'll be responsible for designing and developing new features for our SaaS products. We need someone who is passionate, autonomous, and loves technical challenges. Your main missions will be: Design and develop new features from scratch, both on the frontend and backend, Independently developing new features that enhance user experience and increase product functionality. Stepping into the role of technical lead within your squad, driving excellence and setting standards. Improve the code base with refactoring, bug fixes, and optimization Work on multiple projects simultaneously Help the customer support team on technical issues, providing prompt and effective solutions Facilitating knowledge sharing and capacity building by training fellow developers, enhancing overall team competency and productivity. Key results Within 3 months you will have Successfully onboarded and integrated into the team Developed a deep understanding of our B2B SaaS products and their technical requirements Contributed to the development of new features and improvements to our existing code base Within 12 months you will have Played a key role in the development and delivery of multiple successful projects Made significant contributions to the optimization and scalability of our software products What’s in it for you? Work in a profitable, bootstrapped, and high-growth company that doesn’t rely on external funding to live. You will have the opportunity to make a lasting impact on a suite of products that are changing the game in multiple industries. Work with passionate senior engineers who share their knowledge and expertise Great ownership of your work. You will be part of a dynamic, innovative, and passionate team that respects autonomy and encourages individual input. No endless meetings Full remote policy You will grow professionally and personally, enhancing your technical skills and expanding your global network. Preferred Experience Must have You’re an expert in TypeScript / JavaScript with at least 7 years of XP You have a proven track record in building and maintaining web applications. You have a robust understanding of NodeJS and MongoDB , and ideally React You’re able to work independently and take ownership of complex projects You’re a fast learner You’re comfortable with the agile methodologies You like to communicate You like to work remotely, Gather, Slack and Notion are your best friends You are adaptable and like to discover new things and you can work on front-end integration, back-end development, mongo optimization, performance issues and more You speak French and English and you are in the French timezone Nice to have You have a first experience in B2B SaaS startup You are self-taught, you have been developing personal projects since you were a child or in the evenings and weekends. This is not mandatory but a big plus for us, we are all passionate about programming and like to create things, both at work and outside Additional Information Salary between 65K€ and 75K€ fixed salary Profit sharing: When lempire wins, all team members share the profits Where you live, and work is totally up to you – we do have an office in Paris if you enjoy l",
-      "postedAt": "2026-12-25T03:40:18.000Z",
-      "remote": false,
-      "eligibilityTier": "verify",
-      "eligibilityReason": "Confirm hires in Pakistan/Asia",
-      "matchScore": 66,
-      "matchReason": "Senior TypeScript SaaS product role with frontend feature and UX work. Fullstack, and 'remote-friendly' with a Paris reference doesn't confirm Asia or Pakistan eligibility, so verify before applying.",
-      "matchedBy": "claude+local"
-    }
-  ]
+  "jobs": []
 }
