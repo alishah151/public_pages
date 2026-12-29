@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-28",
-  "generatedAt": "2026-12-28T07:33:45.612Z",
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T07:47:29.551Z",
   "meta": {
-    "fetchedCount": 1000,
-    "freshCount": 987,
+    "fetchedCount": 982,
+    "freshCount": 969,
     "alreadyProcessedCount": 13,
-    "eligibleCount": 159,
-    "droppedCount": 828,
+    "eligibleCount": 160,
+    "droppedCount": 809,
     "confirmedCount": 0,
     "verifyCount": 0,
     "matchedCount": 0,
