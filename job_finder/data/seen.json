@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T07:47:29.568Z",
+  "updatedAt": "2026-12-30T07:28:17.810Z",
   "jobs": {
     "url:https://job-boards.greenhouse.io/canonical/jobs/5211861": {
       "firstSeen": "2026-11-17",
@@ -1176,6 +1176,24 @@
       "title": "Senior Fullstack TypeScript Developer (Product Engineer)",
       "company": "Lemlist",
       "url": "https://www.arbeitnow.fr/jobs/companies/lemlist/senior-fullstack-typescript-developer-product-engineer-paris-337948"
+    },
+    "url:https://himalayas.app/companies/utility-profit/jobs/full-stack-software-engineer-ai-automation": {
+      "firstSeen": "2026-12-30",
+      "title": "Full Stack Software Engineer — AI & Automation",
+      "company": "Utility Profit",
+      "url": "https://himalayas.app/companies/utility-profit/jobs/full-stack-software-engineer-ai-automation?utm_source=api"
+    },
+    "sid:himalayas::https://himalayas.app/companies/utility-profit/jobs/full-stack-software-engineer-ai-automation?utm_source=api": {
+      "firstSeen": "2026-12-30",
+      "title": "Full Stack Software Engineer — AI & Automation",
+      "company": "Utility Profit",
+      "url": "https://himalayas.app/companies/utility-profit/jobs/full-stack-software-engineer-ai-automation?utm_source=api"
+    },
+    "tc:full stack software engineer — ai & automation|utility profit": {
+      "firstSeen": "2026-12-30",
+      "title": "Full Stack Software Engineer — AI & Automation",
+      "company": "Utility Profit",
+      "url": "https://himalayas.app/companies/utility-profit/jobs/full-stack-software-engineer-ai-automation?utm_source=api"
     }
   }
 }
